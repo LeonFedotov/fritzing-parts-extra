@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns='http://www.w3.org/2000/svg' width='1.400in' height='1.900in' viewBox='0 0 140.0 190.0'>
+<g id='schematic'>
+<rect x='10.0' y='0' width='120.0' height='190.0' fill='#ffffff' stroke='#000' stroke-width='1'/>
+<text x='70.0' y='177.0' font-family='Droid Sans' font-size='8' text-anchor='middle'>OTL Control Board</text>
+<text x='70.0' y='186.0' font-family='Droid Sans' font-size='6' text-anchor='middle'>QT Py socket</text>
+<line id='connector7pin' x1='0' y1='10.0' x2='10.0' y2='10.0' stroke='#000' stroke-width='1'/>
+<rect id='connector7terminal' x='0' y='9.5' width='1' height='1' fill='none'/>
+<text x='12.0' y='12.5' font-family='Droid Sans' font-size='7' text-anchor='start'>5V</text>
+<line id='connector9pin' x1='0' y1='20.0' x2='10.0' y2='20.0' stroke='#000' stroke-width='1'/>
+<rect id='connector9terminal' x='0' y='19.5' width='1' height='1' fill='none'/>
+<text x='12.0' y='22.5' font-family='Droid Sans' font-size='7' text-anchor='start'>3V3</text>
+<line id='connector8pin' x1='0' y1='30.000000000000004' x2='10.0' y2='30.000000000000004' stroke='#000' stroke-width='1'/>
+<rect id='connector8terminal' x='0' y='29.500000000000004' width='1' height='1' fill='none'/>
+<text x='12.0' y='32.5' font-family='Droid Sans' font-size='7' text-anchor='start'>GND</text>
+<line id='connector1pin' x1='0' y1='40.0' x2='10.0' y2='40.0' stroke='#000' stroke-width='1'/>
+<rect id='connector1terminal' x='0' y='39.5' width='1' height='1' fill='none'/>
+<text x='12.0' y='42.5' font-family='Droid Sans' font-size='7' text-anchor='start'>DIMMER</text>
+<line id='connector13pin' x1='0' y1='50.0' x2='10.0' y2='50.0' stroke='#000' stroke-width='1'/>
+<rect id='connector13terminal' x='0' y='49.5' width='1' height='1' fill='none'/>
+<text x='12.0' y='52.5' font-family='Droid Sans' font-size='7' text-anchor='start'>TOGGLE</text>
+<line id='connector2pin' x1='0' y1='60.00000000000001' x2='10.0' y2='60.00000000000001' stroke='#000' stroke-width='1'/>
+<rect id='connector2terminal' x='0' y='59.50000000000001' width='1' height='1' fill='none'/>
+<text x='12.0' y='62.50000000000001' font-family='Droid Sans' font-size='7' text-anchor='start'>PWRBTN</text>
+<line id='connector6pin' x1='0' y1='70.0' x2='10.0' y2='70.0' stroke='#000' stroke-width='1'/>
+<rect id='connector6terminal' x='0' y='69.5' width='1' height='1' fill='none'/>
+<text x='12.0' y='72.5' font-family='Droid Sans' font-size='7' text-anchor='start'>BTN+</text>
+<line id='connector3pin' x1='0' y1='80.0' x2='10.0' y2='80.0' stroke='#000' stroke-width='1'/>
+<rect id='connector3terminal' x='0' y='79.5' width='1' height='1' fill='none'/>
+<text x='12.0' y='82.5' font-family='Droid Sans' font-size='7' text-anchor='start'>BTN-</text>
+<line id='connector4pin' x1='0' y1='90.0' x2='10.0' y2='90.0' stroke='#000' stroke-width='1'/>
+<rect id='connector4terminal' x='0' y='89.5' width='1' height='1' fill='none'/>
+<text x='12.0' y='92.5' font-family='Droid Sans' font-size='7' text-anchor='start'>SDA</text>
+<line id='connector5pin' x1='0' y1='100.0' x2='10.0' y2='100.0' stroke='#000' stroke-width='1'/>
+<rect id='connector5terminal' x='0' y='99.5' width='1' height='1' fill='none'/>
+<text x='12.0' y='102.5' font-family='Droid Sans' font-size='7' text-anchor='start'>SCL</text>
+<line id='connector0pin' x1='0' y1='120.00000000000001' x2='10.0' y2='120.00000000000001' stroke='#000' stroke-width='1'/>
+<rect id='connector0terminal' x='0' y='119.50000000000001' width='1' height='1' fill='none'/>
+<text x='12.0' y='122.50000000000001' font-family='Droid Sans' font-size='7' text-anchor='start'>A0 (nc)</text>
+<line id='connector10pin' x1='0' y1='130.0' x2='10.0' y2='130.0' stroke='#000' stroke-width='1'/>
+<rect id='connector10terminal' x='0' y='129.5' width='1' height='1' fill='none'/>
+<text x='12.0' y='132.5' font-family='Droid Sans' font-size='7' text-anchor='start'>MO (nc)</text>
+<line id='connector11pin' x1='0' y1='140.0' x2='10.0' y2='140.0' stroke='#000' stroke-width='1'/>
+<rect id='connector11terminal' x='0' y='139.5' width='1' height='1' fill='none'/>
+<text x='12.0' y='142.5' font-family='Droid Sans' font-size='7' text-anchor='start'>MI (nc)</text>
+<line id='connector12pin' x1='0' y1='150.0' x2='10.0' y2='150.0' stroke='#000' stroke-width='1'/>
+<rect id='connector12terminal' x='0' y='149.5' width='1' height='1' fill='none'/>
+<text x='12.0' y='152.5' font-family='Droid Sans' font-size='7' text-anchor='start'>SCK (nc)</text>
+<line id='connector14pin' x1='130.0' y1='10.0' x2='140.0' y2='10.0' stroke='#000' stroke-width='1'/>
+<rect id='connector14terminal' x='139.0' y='9.5' width='1' height='1' fill='none'/>
+<text x='128.0' y='12.5' font-family='Droid Sans' font-size='7' text-anchor='end'>24V</text>
+<line id='connector15pin' x1='130.0' y1='20.0' x2='140.0' y2='20.0' stroke='#000' stroke-width='1'/>
+<rect id='connector15terminal' x='139.0' y='19.5' width='1' height='1' fill='none'/>
+<text x='128.0' y='22.5' font-family='Droid Sans' font-size='7' text-anchor='end'>GND</text>
+<line id='connector16pin' x1='130.0' y1='40.0' x2='140.0' y2='40.0' stroke='#000' stroke-width='1'/>
+<rect id='connector16terminal' x='139.0' y='39.5' width='1' height='1' fill='none'/>
+<text x='128.0' y='42.5' font-family='Droid Sans' font-size='7' text-anchor='end'>LED+</text>
+<line id='connector17pin' x1='130.0' y1='50.0' x2='140.0' y2='50.0' stroke='#000' stroke-width='1'/>
+<rect id='connector17terminal' x='139.0' y='49.5' width='1' height='1' fill='none'/>
+<text x='128.0' y='52.5' font-family='Droid Sans' font-size='7' text-anchor='end'>LED-</text>
+</g>
+</svg>

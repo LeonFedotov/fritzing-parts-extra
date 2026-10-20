@@ -9,6 +9,7 @@ Each part has breadboard, schematic and PCB views.
 |---|---|---|
 | [RedBear BLE Nano v1.5](redbear-ble-nano-v1.5) | `RedBearBLENanoV1_5ModuleID` | <img src="redbear-ble-nano-v1.5/preview.png" width="120"> |
 | [Hardkernel ODROID-SHOW2](odroid-show2) | `HardkernelOdroidShow2ModuleID` | <img src="odroid-show2/preview.png" width="240"> |
+| [Open Task Light Control Board V2](otl-control-board) | `OpenTaskLightControlBoardV2Rev2ModuleID` | <img src="otl-control-board/preview.png" width="100"> |
 
 ## Using them
 
@@ -33,6 +34,7 @@ part can be checked against them and rebuilt:
 python3 -m venv .venv && .venv/bin/pip install gerbonara
 .venv/bin/python tools/redbear_ble_nano_v1_5.py ~/code/nRF5x   # a redbear/nRF5x checkout
 python3 tools/odroid_show2.py                                  # measurements are in the script
+python3 tools/otl_control_board.py ~/code/Open-Task-Light       # an Open-Task-Light checkout
 ```
 
 ## Licence

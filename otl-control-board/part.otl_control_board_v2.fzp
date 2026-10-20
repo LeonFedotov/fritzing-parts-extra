@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<module fritzingVersion='1.0.0' moduleId='OpenTaskLightControlBoardV2Rev2ModuleID'>
+ <version>1</version>
+ <title>Open Task Light Control Board V2</title>
+ <label>PCB</label>
+ <date>2026-10-12</date>
+ <author>fritzing-parts-extra, from the Open Task Light Control Board's Eagle source</author>
+ <url>https://github.com/stevenbennett/Open-Task-Light</url>
+ <tags><tag>Open Task Light</tag><tag>OTL</tag><tag>control board</tag><tag>LED driver</tag><tag>QT Py</tag><tag>RCD-24</tag></tags>
+ <properties>
+  <property name='family'>Open Task Light</property>
+  <property name='variant'>V2 REV2</property>
+ </properties>
+ <description>The Open Task Light's Control Board (V2 REV2, by Steven Bennett): 24 V in, a RECOM R-78K5.0 5 V buck, a RECOM RCD-24-0.70/VREF 700 mA LED driver with analogue dimming, a TS12A4515 switch that keeps the LED off until the controller takes over, a TMP75 temperature sensor and a VEML7700 light sensor on I2C, and three capacitive-touch spring contacts. An Adafruit QT Py ESP32-S2 plugs into the two 7-way sockets (USB toward the stem); the connectors are those socket contacts, named by what the board does with them, so another controller can be wired in their place. Geometry from the board's Eagle source (Control Board.brd).</description>
+ <views>
+  <iconView><layers image='icon/otl_control_board_v2_breadboard.svg'><layer layerId='icon'/></layers></iconView>
+  <breadboardView><layers image='breadboard/otl_control_board_v2_breadboard.svg'><layer layerId='breadboard'/></layers></breadboardView>
+  <schematicView><layers image='schematic/otl_control_board_v2_schematic.svg'><layer layerId='schematic'/></layers></schematicView>
+  <pcbView><layers image='pcb/otl_control_board_v2_pcb.svg'><layer layerId='copper0'/><layer layerId='silkscreen'/><layer layerId='copper1'/></layers></pcbView>
+ </views>
+ <connectors>
+  <connector id='connector0' name='A0' type='female'>
+   <description>QT Py A0 socket, not connected on the board</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector0pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector0pin' terminalId='connector0terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector0pad'/><p layer='copper1' svgId='connector0pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector1' name='DIMMER' type='female'>
+   <description>QT Py A1 (the ESP32-S2's DAC): through Schottky D3 to the RCD-24 driver's analogue dimming pin. 0.13 V full on, 2.6 V full off</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector1pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector1pin' terminalId='connector1terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector1pad'/><p layer='copper1' svgId='connector1pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector2' name='PWRBTN' type='female'>
+   <description>QT Py A2: capacitive touch, the POWER spring contact on the underside</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector2pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector2pin' terminalId='connector2terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector2pad'/><p layer='copper1' svgId='connector2pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector3' name='BTN-' type='female'>
+   <description>QT Py A3: capacitive touch, the BTN- spring contact on the underside</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector3pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector3pin' terminalId='connector3terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector3pad'/><p layer='copper1' svgId='connector3pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector4' name='SDA' type='female'>
+   <description>QT Py SDA: I2C data to the TMP75 and VEML7700, 5.6k pull-up to 3V3</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector4pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector4pin' terminalId='connector4terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector4pad'/><p layer='copper1' svgId='connector4pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector5' name='SCL' type='female'>
+   <description>QT Py SCL: I2C clock to the TMP75 and VEML7700, 5.6k pull-up to 3V3</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector5pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector5pin' terminalId='connector5terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector5pad'/><p layer='copper1' svgId='connector5pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector6' name='BTN+' type='female'>
+   <description>QT Py TX: capacitive touch, the BTN+ spring contact on the underside</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector6pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector6pin' terminalId='connector6terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector6pad'/><p layer='copper1' svgId='connector6pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector7' name='5V' type='female'>
+   <description>QT Py 5V: the board's 5 V buck (R-78K5.0) through Schottky D1, about 4.6 V, powers the controller</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector7pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector7pin' terminalId='connector7terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector7pad'/><p layer='copper1' svgId='connector7pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector8' name='GND' type='female'>
+   <description>QT Py GND</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector8pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector8pin' terminalId='connector8terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector8pad'/><p layer='copper1' svgId='connector8pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector9' name='3V3' type='female'>
+   <description>QT Py 3V: the controller's 3.3 V output powers the TMP75, the VEML7700 and the I2C pull-ups</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector9pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector9pin' terminalId='connector9terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector9pad'/><p layer='copper1' svgId='connector9pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector10' name='MO' type='female'>
+   <description>QT Py MO socket, not connected on the board</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector10pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector10pin' terminalId='connector10terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector10pad'/><p layer='copper1' svgId='connector10pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector11' name='MI' type='female'>
+   <description>QT Py MI socket, not connected on the board</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector11pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector11pin' terminalId='connector11terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector11pad'/><p layer='copper1' svgId='connector11pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector12' name='SCK' type='female'>
+   <description>QT Py SCK socket, not connected on the board</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector12pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector12pin' terminalId='connector12terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector12pad'/><p layer='copper1' svgId='connector12pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector13' name='TOGGLE' type='female'>
+   <description>QT Py RX: TS12A4515 switch input. Low (5.6k pull-down, at boot) holds the dimming pin at 5 V, LED off; drive it high to hand dimming to DIMMER</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector13pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector13pin' terminalId='connector13terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector13pad'/><p layer='copper1' svgId='connector13pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector14' name='24V' type='male'>
+   <description>24 V supply in (Molex Micro-Lock Plus, right angle), through the PTC fuse</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector14pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector14pin' terminalId='connector14terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector14pad'/><p layer='copper1' svgId='connector14pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector15' name='GND' type='male'>
+   <description>24 V supply ground (Molex Micro-Lock Plus, right angle)</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector15pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector15pin' terminalId='connector15terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector15pad'/><p layer='copper1' svgId='connector15pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector16' name='LED+' type='male'>
+   <description>LED anode, RCD-24-0.70 constant-current output, 700 mA (Molex Micro-Lock Plus, vertical)</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector16pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector16pin' terminalId='connector16terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector16pad'/><p layer='copper1' svgId='connector16pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector17' name='LED-' type='male'>
+   <description>LED cathode, RCD-24-0.70 constant-current output (Molex Micro-Lock Plus, vertical)</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector17pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector17pin' terminalId='connector17terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector17pad'/><p layer='copper1' svgId='connector17pad'/></pcbView>
+   </views>
+  </connector>
+ </connectors>
+ <buses>
+  <bus id='gnd'><nodeMember connectorId='connector8'/><nodeMember connectorId='connector15'/></bus>
+ </buses>
+</module>
