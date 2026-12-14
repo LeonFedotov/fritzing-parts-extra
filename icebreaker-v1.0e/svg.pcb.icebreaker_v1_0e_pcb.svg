@@ -67,193 +67,219 @@
   <circle cx='63.583' cy='12.6069' r='1.6' fill='#ffffff' stroke='#000000' stroke-width='0.16'/>
   <text x='26.5' y='19.5' fill='#000' stroke='none' font-family='Droid Sans, sans-serif' font-size='2.1' text-anchor='middle'>iCEBreaker v1.0e</text>
  </g>
- <g id='copper0' fill='none' stroke='#F7BD13' stroke-width='0.55'>
-  <rect id='connector0pad' x='7.953' y='5.1869' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector1pad' cx='11.443' cy='6.1369' r='0.95'/>
-  <circle id='connector2pad' cx='13.983' cy='6.1369' r='0.95'/>
-  <circle id='connector3pad' cx='16.523' cy='6.1369' r='0.95'/>
-  <circle id='connector4pad' cx='19.063' cy='6.1369' r='0.95'/>
-  <circle id='connector5pad' cx='21.603' cy='6.1369' r='0.95'/>
-  <circle id='connector6pad' cx='8.903' cy='3.5969' r='0.95'/>
-  <circle id='connector7pad' cx='11.443' cy='3.5969' r='0.95'/>
-  <circle id='connector8pad' cx='13.983' cy='3.5969' r='0.95'/>
-  <circle id='connector9pad' cx='16.523' cy='3.5969' r='0.95'/>
-  <circle id='connector10pad' cx='19.063' cy='3.5969' r='0.95'/>
-  <circle id='connector11pad' cx='21.603' cy='3.5969' r='0.95'/>
-  <rect id='connector12pad' x='30.813' y='5.1869' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector13pad' cx='34.303' cy='6.1369' r='0.95'/>
-  <circle id='connector14pad' cx='36.843' cy='6.1369' r='0.95'/>
-  <circle id='connector15pad' cx='39.383' cy='6.1369' r='0.95'/>
-  <circle id='connector16pad' cx='41.923' cy='6.1369' r='0.95'/>
-  <circle id='connector17pad' cx='44.463' cy='6.1369' r='0.95'/>
-  <circle id='connector18pad' cx='31.763' cy='3.5969' r='0.95'/>
-  <circle id='connector19pad' cx='34.303' cy='3.5969' r='0.95'/>
-  <circle id='connector20pad' cx='36.843' cy='3.5969' r='0.95'/>
-  <circle id='connector21pad' cx='39.383' cy='3.5969' r='0.95'/>
-  <circle id='connector22pad' cx='41.923' cy='3.5969' r='0.95'/>
-  <circle id='connector23pad' cx='44.463' cy='3.5969' r='0.95'/>
-  <rect id='connector24pad' x='46.053' y='12.8069' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector25pad' cx='47.003' cy='16.2969' r='0.95'/>
-  <circle id='connector26pad' cx='47.003' cy='18.8369' r='0.95'/>
-  <circle id='connector27pad' cx='47.003' cy='21.3769' r='0.95'/>
-  <circle id='connector28pad' cx='47.003' cy='23.9169' r='0.95'/>
-  <circle id='connector29pad' cx='47.003' cy='26.4569' r='0.95'/>
-  <circle id='connector30pad' cx='49.543' cy='13.7569' r='0.95'/>
-  <circle id='connector31pad' cx='49.543' cy='16.2969' r='0.95'/>
-  <circle id='connector32pad' cx='49.543' cy='18.8369' r='0.95'/>
-  <circle id='connector33pad' cx='49.543' cy='21.3769' r='0.95'/>
-  <circle id='connector34pad' cx='49.543' cy='23.9169' r='0.95'/>
-  <circle id='connector35pad' cx='49.543' cy='26.4569' r='0.95'/>
-  <rect id='connector36pad' x='57.483' y='12.8069' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector37pad' cx='58.433' cy='16.2969' r='0.95'/>
-  <circle id='connector38pad' cx='58.433' cy='18.8369' r='0.95'/>
-  <circle id='connector39pad' cx='58.433' cy='21.3769' r='0.95'/>
-  <circle id='connector40pad' cx='58.433' cy='23.9169' r='0.95'/>
-  <circle id='connector41pad' cx='58.433' cy='26.4569' r='0.95'/>
-  <circle id='connector42pad' cx='55.893' cy='13.7569' r='0.95'/>
-  <circle id='connector43pad' cx='55.893' cy='16.2969' r='0.95'/>
-  <circle id='connector44pad' cx='55.893' cy='18.8369' r='0.95'/>
-  <circle id='connector45pad' cx='55.893' cy='21.3769' r='0.95'/>
-  <circle id='connector46pad' cx='55.893' cy='23.9169' r='0.95'/>
-  <circle id='connector47pad' cx='55.893' cy='26.4569' r='0.95'/>
-  <rect id='connector48pad' x='25.733' y='35.6669' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector49pad' cx='29.223' cy='36.6169' r='0.95'/>
-  <circle id='connector50pad' cx='31.763' cy='36.6169' r='0.95'/>
-  <circle id='connector51pad' cx='34.303' cy='36.6169' r='0.95'/>
-  <circle id='connector52pad' cx='36.843' cy='36.6169' r='0.95'/>
-  <circle id='connector53pad' cx='39.383' cy='36.6169' r='0.95'/>
-  <circle id='connector54pad' cx='41.923' cy='36.6169' r='0.95'/>
-  <rect id='connector55pad' x='13.033' y='35.6669' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector56pad' cx='13.983' cy='34.0769' r='0.95'/>
-  <circle id='connector57pad' cx='16.523' cy='36.6169' r='0.95'/>
-  <circle id='connector58pad' cx='16.523' cy='34.0769' r='0.95'/>
-  <circle id='connector59pad' cx='19.063' cy='36.6169' r='0.95'/>
-  <circle id='connector60pad' cx='19.063' cy='34.0769' r='0.95'/>
-  <circle id='connector61pad' cx='21.603' cy='36.6169' r='0.95'/>
-  <circle id='connector62pad' cx='21.603' cy='34.0769' r='0.95'/>
-  <rect id='connector63pad' x='25.733' y='5.1869' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector64pad' cx='26.683' cy='3.5969' r='0.95'/>
-  <rect id='connector65pad' x='46.053' y='30.5869' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector66pad' cx='49.543' cy='31.5369' r='0.95'/>
-  <rect id='connector67pad' x='40.973' y='28.0469' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector68pad' cx='41.923' cy='31.5369' r='0.95'/>
-  <rect id='connector69pad' x='63.833' y='5.1869' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector70pad' cx='64.783' cy='3.5969' r='0.95'/>
-  <circle id='connector71pad' cx='67.323' cy='6.1369' r='0.95'/>
-  <circle id='connector72pad' cx='67.323' cy='3.5969' r='0.95'/>
-  <circle id='connector73pad' cx='69.863' cy='6.1369' r='0.95'/>
-  <circle id='connector74pad' cx='69.863' cy='3.5969' r='0.95'/>
-  <circle id='connector75pad' cx='72.403' cy='6.1369' r='0.95'/>
-  <circle id='connector76pad' cx='72.403' cy='3.5969' r='0.95'/>
-  <rect id='connector77pad' x='60.023' y='5.1869' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector78pad' cx='58.433' cy='6.1369' r='0.95'/>
-  <circle id='connector79pad' cx='55.893' cy='6.1369' r='0.95'/>
-  <rect id='connector80pad' x='63.833' y='35.6669' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector81pad' cx='64.783' cy='34.0769' r='0.95'/>
-  <circle id='connector82pad' cx='67.323' cy='36.6169' r='0.95'/>
-  <circle id='connector83pad' cx='67.323' cy='34.0769' r='0.95'/>
-  <circle id='connector84pad' cx='69.863' cy='36.6169' r='0.95'/>
-  <circle id='connector85pad' cx='69.863' cy='34.0769' r='0.95'/>
-  <circle id='connector86pad' cx='72.403' cy='36.6169' r='0.95'/>
-  <circle id='connector87pad' cx='72.403' cy='34.0769' r='0.95'/>
-  <rect id='connector88pad' x='54.943' y='33.1269' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector89pad' cx='55.893' cy='36.6169' r='0.95'/>
-  <circle id='connector90pad' cx='58.433' cy='34.0769' r='0.95'/>
-  <circle id='connector91pad' cx='58.433' cy='36.6169' r='0.95'/>
+ <g id='copper0'>
+  <rect x='7.953' y='5.1869' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector0pad' cx='8.903' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector1pad' cx='11.443' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector2pad' cx='13.983' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector3pad' cx='16.523' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector4pad' cx='19.063' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector5pad' cx='21.603' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector6pad' cx='8.903' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector7pad' cx='11.443' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector8pad' cx='13.983' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector9pad' cx='16.523' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector10pad' cx='19.063' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector11pad' cx='21.603' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='30.813' y='5.1869' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector12pad' cx='31.763' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector13pad' cx='34.303' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector14pad' cx='36.843' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector15pad' cx='39.383' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector16pad' cx='41.923' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector17pad' cx='44.463' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector18pad' cx='31.763' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector19pad' cx='34.303' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector20pad' cx='36.843' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector21pad' cx='39.383' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector22pad' cx='41.923' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector23pad' cx='44.463' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='46.053' y='12.8069' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector24pad' cx='47.003' cy='13.7569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector25pad' cx='47.003' cy='16.2969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector26pad' cx='47.003' cy='18.8369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector27pad' cx='47.003' cy='21.3769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector28pad' cx='47.003' cy='23.9169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector29pad' cx='47.003' cy='26.4569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector30pad' cx='49.543' cy='13.7569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector31pad' cx='49.543' cy='16.2969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector32pad' cx='49.543' cy='18.8369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector33pad' cx='49.543' cy='21.3769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector34pad' cx='49.543' cy='23.9169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector35pad' cx='49.543' cy='26.4569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='57.483' y='12.8069' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector36pad' cx='58.433' cy='13.7569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector37pad' cx='58.433' cy='16.2969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector38pad' cx='58.433' cy='18.8369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector39pad' cx='58.433' cy='21.3769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector40pad' cx='58.433' cy='23.9169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector41pad' cx='58.433' cy='26.4569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector42pad' cx='55.893' cy='13.7569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector43pad' cx='55.893' cy='16.2969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector44pad' cx='55.893' cy='18.8369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector45pad' cx='55.893' cy='21.3769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector46pad' cx='55.893' cy='23.9169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector47pad' cx='55.893' cy='26.4569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='25.733' y='35.6669' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector48pad' cx='26.683' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector49pad' cx='29.223' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector50pad' cx='31.763' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector51pad' cx='34.303' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector52pad' cx='36.843' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector53pad' cx='39.383' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector54pad' cx='41.923' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='13.033' y='35.6669' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector55pad' cx='13.983' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector56pad' cx='13.983' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector57pad' cx='16.523' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector58pad' cx='16.523' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector59pad' cx='19.063' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector60pad' cx='19.063' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector61pad' cx='21.603' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector62pad' cx='21.603' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='25.733' y='5.1869' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector63pad' cx='26.683' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector64pad' cx='26.683' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='46.053' y='30.5869' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector65pad' cx='47.003' cy='31.5369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector66pad' cx='49.543' cy='31.5369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='40.973' y='28.0469' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector67pad' cx='41.923' cy='28.9969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector68pad' cx='41.923' cy='31.5369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='63.833' y='5.1869' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector69pad' cx='64.783' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector70pad' cx='64.783' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector71pad' cx='67.323' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector72pad' cx='67.323' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector73pad' cx='69.863' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector74pad' cx='69.863' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector75pad' cx='72.403' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector76pad' cx='72.403' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='60.023' y='5.1869' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector77pad' cx='60.973' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector78pad' cx='58.433' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector79pad' cx='55.893' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='63.833' y='35.6669' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector80pad' cx='64.783' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector81pad' cx='64.783' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector82pad' cx='67.323' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector83pad' cx='67.323' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector84pad' cx='69.863' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector85pad' cx='69.863' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector86pad' cx='72.403' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector87pad' cx='72.403' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='54.943' y='33.1269' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector88pad' cx='55.893' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector89pad' cx='55.893' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector90pad' cx='58.433' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector91pad' cx='58.433' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
  </g>
- <g id='copper1' fill='none' stroke='#F7BD13' stroke-width='0.55'>
-  <rect id='connector0pad' x='7.953' y='5.1869' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector1pad' cx='11.443' cy='6.1369' r='0.95'/>
-  <circle id='connector2pad' cx='13.983' cy='6.1369' r='0.95'/>
-  <circle id='connector3pad' cx='16.523' cy='6.1369' r='0.95'/>
-  <circle id='connector4pad' cx='19.063' cy='6.1369' r='0.95'/>
-  <circle id='connector5pad' cx='21.603' cy='6.1369' r='0.95'/>
-  <circle id='connector6pad' cx='8.903' cy='3.5969' r='0.95'/>
-  <circle id='connector7pad' cx='11.443' cy='3.5969' r='0.95'/>
-  <circle id='connector8pad' cx='13.983' cy='3.5969' r='0.95'/>
-  <circle id='connector9pad' cx='16.523' cy='3.5969' r='0.95'/>
-  <circle id='connector10pad' cx='19.063' cy='3.5969' r='0.95'/>
-  <circle id='connector11pad' cx='21.603' cy='3.5969' r='0.95'/>
-  <rect id='connector12pad' x='30.813' y='5.1869' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector13pad' cx='34.303' cy='6.1369' r='0.95'/>
-  <circle id='connector14pad' cx='36.843' cy='6.1369' r='0.95'/>
-  <circle id='connector15pad' cx='39.383' cy='6.1369' r='0.95'/>
-  <circle id='connector16pad' cx='41.923' cy='6.1369' r='0.95'/>
-  <circle id='connector17pad' cx='44.463' cy='6.1369' r='0.95'/>
-  <circle id='connector18pad' cx='31.763' cy='3.5969' r='0.95'/>
-  <circle id='connector19pad' cx='34.303' cy='3.5969' r='0.95'/>
-  <circle id='connector20pad' cx='36.843' cy='3.5969' r='0.95'/>
-  <circle id='connector21pad' cx='39.383' cy='3.5969' r='0.95'/>
-  <circle id='connector22pad' cx='41.923' cy='3.5969' r='0.95'/>
-  <circle id='connector23pad' cx='44.463' cy='3.5969' r='0.95'/>
-  <rect id='connector24pad' x='46.053' y='12.8069' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector25pad' cx='47.003' cy='16.2969' r='0.95'/>
-  <circle id='connector26pad' cx='47.003' cy='18.8369' r='0.95'/>
-  <circle id='connector27pad' cx='47.003' cy='21.3769' r='0.95'/>
-  <circle id='connector28pad' cx='47.003' cy='23.9169' r='0.95'/>
-  <circle id='connector29pad' cx='47.003' cy='26.4569' r='0.95'/>
-  <circle id='connector30pad' cx='49.543' cy='13.7569' r='0.95'/>
-  <circle id='connector31pad' cx='49.543' cy='16.2969' r='0.95'/>
-  <circle id='connector32pad' cx='49.543' cy='18.8369' r='0.95'/>
-  <circle id='connector33pad' cx='49.543' cy='21.3769' r='0.95'/>
-  <circle id='connector34pad' cx='49.543' cy='23.9169' r='0.95'/>
-  <circle id='connector35pad' cx='49.543' cy='26.4569' r='0.95'/>
-  <rect id='connector36pad' x='57.483' y='12.8069' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector37pad' cx='58.433' cy='16.2969' r='0.95'/>
-  <circle id='connector38pad' cx='58.433' cy='18.8369' r='0.95'/>
-  <circle id='connector39pad' cx='58.433' cy='21.3769' r='0.95'/>
-  <circle id='connector40pad' cx='58.433' cy='23.9169' r='0.95'/>
-  <circle id='connector41pad' cx='58.433' cy='26.4569' r='0.95'/>
-  <circle id='connector42pad' cx='55.893' cy='13.7569' r='0.95'/>
-  <circle id='connector43pad' cx='55.893' cy='16.2969' r='0.95'/>
-  <circle id='connector44pad' cx='55.893' cy='18.8369' r='0.95'/>
-  <circle id='connector45pad' cx='55.893' cy='21.3769' r='0.95'/>
-  <circle id='connector46pad' cx='55.893' cy='23.9169' r='0.95'/>
-  <circle id='connector47pad' cx='55.893' cy='26.4569' r='0.95'/>
-  <rect id='connector48pad' x='25.733' y='35.6669' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector49pad' cx='29.223' cy='36.6169' r='0.95'/>
-  <circle id='connector50pad' cx='31.763' cy='36.6169' r='0.95'/>
-  <circle id='connector51pad' cx='34.303' cy='36.6169' r='0.95'/>
-  <circle id='connector52pad' cx='36.843' cy='36.6169' r='0.95'/>
-  <circle id='connector53pad' cx='39.383' cy='36.6169' r='0.95'/>
-  <circle id='connector54pad' cx='41.923' cy='36.6169' r='0.95'/>
-  <rect id='connector55pad' x='13.033' y='35.6669' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector56pad' cx='13.983' cy='34.0769' r='0.95'/>
-  <circle id='connector57pad' cx='16.523' cy='36.6169' r='0.95'/>
-  <circle id='connector58pad' cx='16.523' cy='34.0769' r='0.95'/>
-  <circle id='connector59pad' cx='19.063' cy='36.6169' r='0.95'/>
-  <circle id='connector60pad' cx='19.063' cy='34.0769' r='0.95'/>
-  <circle id='connector61pad' cx='21.603' cy='36.6169' r='0.95'/>
-  <circle id='connector62pad' cx='21.603' cy='34.0769' r='0.95'/>
-  <rect id='connector63pad' x='25.733' y='5.1869' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector64pad' cx='26.683' cy='3.5969' r='0.95'/>
-  <rect id='connector65pad' x='46.053' y='30.5869' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector66pad' cx='49.543' cy='31.5369' r='0.95'/>
-  <rect id='connector67pad' x='40.973' y='28.0469' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector68pad' cx='41.923' cy='31.5369' r='0.95'/>
-  <rect id='connector69pad' x='63.833' y='5.1869' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector70pad' cx='64.783' cy='3.5969' r='0.95'/>
-  <circle id='connector71pad' cx='67.323' cy='6.1369' r='0.95'/>
-  <circle id='connector72pad' cx='67.323' cy='3.5969' r='0.95'/>
-  <circle id='connector73pad' cx='69.863' cy='6.1369' r='0.95'/>
-  <circle id='connector74pad' cx='69.863' cy='3.5969' r='0.95'/>
-  <circle id='connector75pad' cx='72.403' cy='6.1369' r='0.95'/>
-  <circle id='connector76pad' cx='72.403' cy='3.5969' r='0.95'/>
-  <rect id='connector77pad' x='60.023' y='5.1869' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector78pad' cx='58.433' cy='6.1369' r='0.95'/>
-  <circle id='connector79pad' cx='55.893' cy='6.1369' r='0.95'/>
-  <rect id='connector80pad' x='63.833' y='35.6669' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector81pad' cx='64.783' cy='34.0769' r='0.95'/>
-  <circle id='connector82pad' cx='67.323' cy='36.6169' r='0.95'/>
-  <circle id='connector83pad' cx='67.323' cy='34.0769' r='0.95'/>
-  <circle id='connector84pad' cx='69.863' cy='36.6169' r='0.95'/>
-  <circle id='connector85pad' cx='69.863' cy='34.0769' r='0.95'/>
-  <circle id='connector86pad' cx='72.403' cy='36.6169' r='0.95'/>
-  <circle id='connector87pad' cx='72.403' cy='34.0769' r='0.95'/>
-  <rect id='connector88pad' x='54.943' y='33.1269' width='1.9' height='1.9' rx='0.15'/>
-  <circle id='connector89pad' cx='55.893' cy='36.6169' r='0.95'/>
-  <circle id='connector90pad' cx='58.433' cy='34.0769' r='0.95'/>
-  <circle id='connector91pad' cx='58.433' cy='36.6169' r='0.95'/>
+ <g id='copper1'>
+  <rect x='7.953' y='5.1869' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector0pad' cx='8.903' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector1pad' cx='11.443' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector2pad' cx='13.983' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector3pad' cx='16.523' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector4pad' cx='19.063' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector5pad' cx='21.603' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector6pad' cx='8.903' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector7pad' cx='11.443' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector8pad' cx='13.983' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector9pad' cx='16.523' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector10pad' cx='19.063' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector11pad' cx='21.603' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='30.813' y='5.1869' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector12pad' cx='31.763' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector13pad' cx='34.303' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector14pad' cx='36.843' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector15pad' cx='39.383' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector16pad' cx='41.923' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector17pad' cx='44.463' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector18pad' cx='31.763' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector19pad' cx='34.303' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector20pad' cx='36.843' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector21pad' cx='39.383' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector22pad' cx='41.923' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector23pad' cx='44.463' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='46.053' y='12.8069' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector24pad' cx='47.003' cy='13.7569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector25pad' cx='47.003' cy='16.2969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector26pad' cx='47.003' cy='18.8369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector27pad' cx='47.003' cy='21.3769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector28pad' cx='47.003' cy='23.9169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector29pad' cx='47.003' cy='26.4569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector30pad' cx='49.543' cy='13.7569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector31pad' cx='49.543' cy='16.2969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector32pad' cx='49.543' cy='18.8369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector33pad' cx='49.543' cy='21.3769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector34pad' cx='49.543' cy='23.9169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector35pad' cx='49.543' cy='26.4569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='57.483' y='12.8069' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector36pad' cx='58.433' cy='13.7569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector37pad' cx='58.433' cy='16.2969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector38pad' cx='58.433' cy='18.8369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector39pad' cx='58.433' cy='21.3769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector40pad' cx='58.433' cy='23.9169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector41pad' cx='58.433' cy='26.4569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector42pad' cx='55.893' cy='13.7569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector43pad' cx='55.893' cy='16.2969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector44pad' cx='55.893' cy='18.8369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector45pad' cx='55.893' cy='21.3769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector46pad' cx='55.893' cy='23.9169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector47pad' cx='55.893' cy='26.4569' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='25.733' y='35.6669' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector48pad' cx='26.683' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector49pad' cx='29.223' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector50pad' cx='31.763' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector51pad' cx='34.303' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector52pad' cx='36.843' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector53pad' cx='39.383' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector54pad' cx='41.923' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='13.033' y='35.6669' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector55pad' cx='13.983' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector56pad' cx='13.983' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector57pad' cx='16.523' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector58pad' cx='16.523' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector59pad' cx='19.063' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector60pad' cx='19.063' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector61pad' cx='21.603' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector62pad' cx='21.603' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='25.733' y='5.1869' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector63pad' cx='26.683' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector64pad' cx='26.683' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='46.053' y='30.5869' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector65pad' cx='47.003' cy='31.5369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector66pad' cx='49.543' cy='31.5369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='40.973' y='28.0469' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector67pad' cx='41.923' cy='28.9969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector68pad' cx='41.923' cy='31.5369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='63.833' y='5.1869' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector69pad' cx='64.783' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector70pad' cx='64.783' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector71pad' cx='67.323' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector72pad' cx='67.323' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector73pad' cx='69.863' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector74pad' cx='69.863' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector75pad' cx='72.403' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector76pad' cx='72.403' cy='3.5969' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='60.023' y='5.1869' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector77pad' cx='60.973' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector78pad' cx='58.433' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector79pad' cx='55.893' cy='6.1369' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='63.833' y='35.6669' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector80pad' cx='64.783' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector81pad' cx='64.783' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector82pad' cx='67.323' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector83pad' cx='67.323' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector84pad' cx='69.863' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector85pad' cx='69.863' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector86pad' cx='72.403' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector87pad' cx='72.403' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <rect x='54.943' y='33.1269' width='1.9' height='1.9' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector88pad' cx='55.893' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector89pad' cx='55.893' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector90pad' cx='58.433' cy='34.0769' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
+  <circle id='connector91pad' cx='58.433' cy='36.6169' r='0.95' fill='none' stroke='#F7BD13' stroke-width='0.55'/>
   <rect id='connector92pad' x='2.098' y='15.7969' width='2.65' height='1' fill='#F7BD13' stroke='none'/>
   <rect id='connector93pad' x='2.098' y='18.3369' width='2.65' height='1' fill='#F7BD13' stroke='none'/>
   <rect id='connector94pad' x='2.098' y='20.8769' width='2.65' height='1' fill='#F7BD13' stroke='none'/>

@@ -11,7 +11,7 @@
   <property name='family'>microSD card</property>
   <property name='variant'>ADSM302 host male edge adapter</property>
  </properties>
- <description>An eight-contact ADSM302 microscope-host microSD male edge shown from the contact side, with the contact edge up and the side notch at left. Connectors are H_DAT2, H_DAT3, H_CMD, H_VDD (sense/reference only), H_CLK, H_GND, H_DAT0 and H_DAT1. Outline and contact geometry are derived from SparkFun's microSD Sniffer Eagle package at commit cb837970e6bd69acb9d3e0466fef1f0d04ab7078, licensed CC BY-SA 4.0.</description>
+ <description>An eight-contact ADSM302 microscope-host microSD male edge shown from the contact side, with the contact edge up and the side notch at left; the PCB view is the usual top view, so there the contact edge is down. Connectors are H_DAT2, H_DAT3, H_CMD, H_VDD (sense/reference only), H_CLK, H_GND, H_DAT0 and H_DAT1. Outline and contact geometry are derived from SparkFun's microSD Sniffer Eagle package at commit cb837970e6bd69acb9d3e0466fef1f0d04ab7078, licensed CC BY-SA 4.0.</description>
  <views>
   <iconView><layers image='icon/microsd_edge_adapter_breadboard.svg'><layer layerId='icon'/></layers></iconView>
   <breadboardView><layers image='breadboard/microsd_edge_adapter_breadboard.svg'><layer layerId='breadboard'/></layers></breadboardView>

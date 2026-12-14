@@ -245,14 +245,16 @@ def pcb(data: dict) -> str:
         f"<text x='{n(width / 2)}' y='{n(height / 2 + 0.3)}' font-family='Droid Sans Mono' font-size='1.2' text-anchor='middle'>U1</text>",
         "</g>",
     ]
+    # Fritzing drills only circles, so every header connector is a circle;
+    # pin 1 adds a square outline around it, as Fritzing's own headers do.
+    copper = "fill='none' stroke='#f7bd13' stroke-width='0.5'"
     for layer in ("copper0", "copper1"):
         parts.append(f"<g id='{layer}'>")
         for pin in connectors(data):
             cid, px, py = pin["connector"], pin["x_mm"], pin["y_mm"]
             if pin["header_pin"] == 1:
-                parts.append(f"<rect id='connector{cid}pad' x='{n(px - 0.8)}' y='{n(py - 0.8)}' width='1.6' height='1.6' fill='none' stroke='#f7bd13' stroke-width='0.5'/>")
-            else:
-                parts.append(f"<circle id='connector{cid}pad' cx='{n(px)}' cy='{n(py)}' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>")
+                parts.append(f"<rect x='{n(px - 0.8)}' y='{n(py - 0.8)}' width='1.6' height='1.6' {copper}/>")
+            parts.append(f"<circle id='connector{cid}pad' cx='{n(px)}' cy='{n(py)}' r='0.8' {copper}/>")
         parts.append("</g>")
     parts.extend(["</svg>", ""])
     return "\n".join(parts)
