@@ -7,7 +7,8 @@ layout. Module id: `studio_microscope_esp32_devkit_v1_30pin`.
 
 The USB connector is at the bottom and the module antenna at the top. The two
 physical ground pins have distinct names so sketches can select them without
-ambiguity: `GND_3V3` is beside `3V3`, and `GND_VIN` is beside `VIN`.
+ambiguity: `GND_3V3` is beside `3V3`, and `GND_VIN` is beside `VIN`. They
+share a `gnd` bus, as on the board, so wiring either one grounds both.
 
 ## Connector IDs
 
@@ -16,9 +17,9 @@ ambiguity: `GND_3V3` is beside `3V3`, and `GND_VIN` is beside `VIN`.
 | 15–29 | EN, VP, VN, D34, D35, D32, D33, D25, D26, D27, D14, D12, D13, GND_VIN, VIN | 14–0 | D23, D22, TX0, RX0, D21, D19, D18, D5, TX2, RX2, D4, D2, D15, GND_3V3, 3V3 |
 
 The PCB view is a diagrammatic carrier-board footprint for the two 15-pin,
-2.54-mm headers. DevKit clone dimensions, USB connector shapes, regulators,
-and USB/VIN power paths vary; verify the actual board before fabrication or
-back-powering it.
+2.54-mm headers, whose rows are 25.4 mm (1.0 in) apart. DevKit clone
+dimensions, USB connector shapes, regulators, and USB/VIN power paths vary;
+verify the actual board before fabrication or back-powering it.
 
 ## Rebuilding
 

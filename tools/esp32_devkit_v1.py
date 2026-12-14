@@ -64,23 +64,23 @@ def breadboard(group_id: str = "breadboard") -> str:
     for row, index in enumerate(LEFT):
         y = 24 + row * 10
         pins.append(
-            f"<circle id='connector{index}pin' cx='4' cy='{y}' r='3.2' "
+            f"<circle id='connector{index}pin' cx='5' cy='{y}' r='3.2' "
             "fill='#d2aa43' stroke='#74591c' stroke-width='1'/>"
-            f"<circle cx='4' cy='{y}' r='1.25' fill='#303438'/>"
+            f"<circle cx='5' cy='{y}' r='1.25' fill='#303438'/>"
         )
         labels.append(
-            f"<text x='9' y='{y + 1.5}' fill='#edf2f4' {FONT} "
+            f"<text x='10' y='{y + 1.5}' fill='#edf2f4' {FONT} "
             f"font-size='3.7'>{escape(CONNECTORS[index][0])}</text>"
         )
     for row, index in enumerate(RIGHT):
         y = 24 + row * 10
         pins.append(
-            f"<circle id='connector{index}pin' cx='106' cy='{y}' r='3.2' "
+            f"<circle id='connector{index}pin' cx='105' cy='{y}' r='3.2' "
             "fill='#d2aa43' stroke='#74591c' stroke-width='1'/>"
-            f"<circle cx='106' cy='{y}' r='1.25' fill='#303438'/>"
+            f"<circle cx='105' cy='{y}' r='1.25' fill='#303438'/>"
         )
         labels.append(
-            f"<text x='101' y='{y + 1.5}' fill='#edf2f4' {FONT} "
+            f"<text x='100' y='{y + 1.5}' fill='#edf2f4' {FONT} "
             f"font-size='3.7' text-anchor='end'>{escape(CONNECTORS[index][0])}</text>"
         )
 
@@ -151,18 +151,19 @@ def schematic() -> str:
 
 
 def pcb() -> str:
-    # Diagrammatic carrier-board footprint: two 15-pin, 2.54-mm headers.
+    # Diagrammatic carrier-board footprint: two 15-pin, 2.54-mm headers whose
+    # rows are 25.4 mm (1.0 in) apart, centred on the 27.94-mm board.
     pads: list[str] = []
     for row, index in enumerate(LEFT):
         y = 6.096 + row * 2.54
         pads.append(
-            f"<circle id='connector{index}pad' cx='1.016' cy='{y:.3f}' r='1.016' "
+            f"<circle id='connector{index}pad' cx='1.270' cy='{y:.3f}' r='1.016' "
             "fill='none' stroke='#f7bd13' stroke-width='0.508'/>"
         )
     for row, index in enumerate(RIGHT):
         y = 6.096 + row * 2.54
         pads.append(
-            f"<circle id='connector{index}pad' cx='26.924' cy='{y:.3f}' r='1.016' "
+            f"<circle id='connector{index}pad' cx='26.670' cy='{y:.3f}' r='1.016' "
             "fill='none' stroke='#f7bd13' stroke-width='0.508'/>"
         )
     return f"""<?xml version='1.0' encoding='UTF-8'?>
@@ -206,6 +207,9 @@ def fzp() -> str:
  <connectors>
 {chr(10).join(connectors)}
  </connectors>
+ <buses>
+  <bus id='gnd'><nodeMember connectorId='connector1'/><nodeMember connectorId='connector28'/></bus>
+ </buses>
 </module>
 """
 

@@ -255,4 +255,7 @@
    </views>
   </connector>
  </connectors>
+ <buses>
+  <bus id='gnd'><nodeMember connectorId='connector1'/><nodeMember connectorId='connector28'/></bus>
+ </buses>
 </module>
