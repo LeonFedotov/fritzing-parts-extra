@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Geometry derived from SparkFun microSD Sniffer commit cb837970e6bd69acb9d3e0466fef1f0d04ab7078; CC BY-SA 4.0. -->
+<svg xmlns='http://www.w3.org/2000/svg' width='0.43307in' height='0.59055in' viewBox='0 0 11.000 15.000'>
+<g id='breadboard'>
+<path d='M 11.000 0.000 L 11.000 15.000 L 0.000 15.000 L 0.000 9.600 L 0.400 9.200 L 0.400 7.400 L 0.000 7.000 L 0.000 6.000 L 1.000 5.000 L 1.000 0.000 Z' fill='#174d3c' stroke='#0d3328' stroke-width='0.140'/>
+<path d='M 1.150 5.350 L 10.500 5.350' stroke='#26705a' stroke-width='0.090'/>
+<text x='6.050' y='11.300' font-family='Droid Sans' font-size='1.350' font-weight='bold' text-anchor='middle' fill='#e5f2ed'>microSD</text>
+<text x='6.050' y='12.650' font-family='Droid Sans' font-size='0.720' text-anchor='middle' fill='#9bc9b9'>EDGE ADAPTER</text>
+<text x='6.050' y='14.180' font-family='Droid Sans Mono' font-size='0.450' text-anchor='middle' fill='#84b5a5'>CONTACT SIDE</text>
+<rect id='connector0pin' x='1.875' y='0.675' width='0.850' height='3.250' fill='#d9b24c' stroke='#9d7724' stroke-width='0.060'/>
+<line x1='1.975' y1='0.795' x2='2.625' y2='0.795' stroke='#f5d982' stroke-width='0.055'/>
+<text x='2.300' y='4.720' font-family='Droid Sans Mono' font-size='0.560' text-anchor='middle' fill='#e5f2ed'>1</text>
+<rect id='connector1pin' x='2.975' y='0.675' width='0.850' height='3.250' fill='#d9b24c' stroke='#9d7724' stroke-width='0.060'/>
+<line x1='3.075' y1='0.795' x2='3.725' y2='0.795' stroke='#f5d982' stroke-width='0.055'/>
+<text x='3.400' y='4.720' font-family='Droid Sans Mono' font-size='0.560' text-anchor='middle' fill='#e5f2ed'>2</text>
+<rect id='connector2pin' x='4.075' y='0.675' width='0.850' height='3.250' fill='#d9b24c' stroke='#9d7724' stroke-width='0.060'/>
+<line x1='4.175' y1='0.795' x2='4.825' y2='0.795' stroke='#f5d982' stroke-width='0.055'/>
+<text x='4.500' y='4.720' font-family='Droid Sans Mono' font-size='0.560' text-anchor='middle' fill='#e5f2ed'>3</text>
+<rect id='connector3pin' x='5.175' y='0.225' width='0.850' height='3.750' fill='#d9b24c' stroke='#9d7724' stroke-width='0.060'/>
+<line x1='5.275' y1='0.345' x2='5.925' y2='0.345' stroke='#f5d982' stroke-width='0.055'/>
+<text x='5.600' y='4.720' font-family='Droid Sans Mono' font-size='0.560' text-anchor='middle' fill='#e5f2ed'>4</text>
+<rect id='connector4pin' x='6.275' y='0.675' width='0.850' height='3.250' fill='#d9b24c' stroke='#9d7724' stroke-width='0.060'/>
+<line x1='6.375' y1='0.795' x2='7.025' y2='0.795' stroke='#f5d982' stroke-width='0.055'/>
+<text x='6.700' y='4.720' font-family='Droid Sans Mono' font-size='0.560' text-anchor='middle' fill='#e5f2ed'>5</text>
+<rect id='connector5pin' x='7.375' y='0.225' width='0.850' height='3.750' fill='#d9b24c' stroke='#9d7724' stroke-width='0.060'/>
+<line x1='7.475' y1='0.345' x2='8.125' y2='0.345' stroke='#f5d982' stroke-width='0.055'/>
+<text x='7.800' y='4.720' font-family='Droid Sans Mono' font-size='0.560' text-anchor='middle' fill='#e5f2ed'>6</text>
+<rect id='connector6pin' x='8.475' y='0.675' width='0.850' height='3.250' fill='#d9b24c' stroke='#9d7724' stroke-width='0.060'/>
+<line x1='8.575' y1='0.795' x2='9.225' y2='0.795' stroke='#f5d982' stroke-width='0.055'/>
+<text x='8.900' y='4.720' font-family='Droid Sans Mono' font-size='0.560' text-anchor='middle' fill='#e5f2ed'>7</text>
+<rect id='connector7pin' x='9.575' y='0.675' width='0.850' height='3.250' fill='#d9b24c' stroke='#9d7724' stroke-width='0.060'/>
+<line x1='9.675' y1='0.795' x2='10.325' y2='0.795' stroke='#f5d982' stroke-width='0.055'/>
+<text x='10.000' y='4.720' font-family='Droid Sans Mono' font-size='0.560' text-anchor='middle' fill='#e5f2ed'>8</text>
+</g>
+</svg>

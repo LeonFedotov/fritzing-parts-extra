@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<module fritzingVersion='1.0.0' moduleId='SN74CB3Q3245SDIoffBoundaryExperimentalRev0ModuleID'>
+ <version>1</version>
+ <title>SN74CB3Q3245 SD Ioff Boundary (Experimental Rev 0)</title>
+ <label>SD Ioff</label>
+ <date>2026-12-14</date>
+ <author>fritzing-parts-extra contributors</author>
+ <url>https://www.ti.com/lit/ds/symlink/sn74cb3q3245.pdf</url>
+ <tags><tag>SN74CB3Q3245</tag><tag>SD</tag><tag>SPI</tag><tag>Ioff</tag><tag>bus switch</tag><tag>FPGA</tag><tag>experimental</tag></tags>
+ <properties>
+  <property name='family'>SD Ioff boundary module</property>
+  <property name='variant'>Experimental Rev 0</property>
+  <property name='status'>EXPERIMENTAL / UNBUILT</property>
+  <property name='license'>CC BY-SA 4.0</property>
+ </properties>
+ <description>EXPERIMENTAL / UNBUILT Rev-0 reference-board concept. Three SD lines (CLK, CMD and DAT0) cross an SN74CB3Q3245 partial-power-down/Ioff bus switch. R1 holds /OE high (off) from local F_3V3; host H_VDD drives Q1 to pull /OE low. Q2 and R3 provide active-high local F_SENSE. H_GND and F_GND are directly common: this is not galvanic isolation and not a voltage-level translator. Header geometry and circuit values are provisional.</description>
+ <views>
+  <iconView><layers image='icon/sn74cb3q3245_sd_ioff_boundary_breadboard.svg'><layer layerId='icon'/></layers></iconView>
+  <breadboardView><layers image='breadboard/sn74cb3q3245_sd_ioff_boundary_breadboard.svg'><layer layerId='breadboard'/></layers></breadboardView>
+  <schematicView><layers image='schematic/sn74cb3q3245_sd_ioff_boundary_schematic.svg'><layer layerId='schematic'/></layers></schematicView>
+  <pcbView><layers image='pcb/sn74cb3q3245_sd_ioff_boundary_pcb.svg'><layer layerId='copper0'/><layer layerId='silkscreen'/><layer layerId='copper1'/></layers></pcbView>
+ </views>
+ <connectors>
+  <connector id='connector0' name='H_CLK' type='male'>
+   <description>J1 pin 1: Host SD clock; switched through U1 A1-B1 to F_CLK</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector0pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector0pin' terminalId='connector0terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector0pad'/><p layer='copper1' svgId='connector0pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector1' name='H_CMD' type='male'>
+   <description>J1 pin 2: Host SD command; bidirectional, switched through U1 A2-B2 to F_CMD</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector1pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector1pin' terminalId='connector1terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector1pad'/><p layer='copper1' svgId='connector1pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector2' name='H_DAT0' type='male'>
+   <description>J1 pin 3: Host SD data bit 0; bidirectional, switched through U1 A3-B3 to F_DAT0</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector2pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector2pin' terminalId='connector2terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector2pad'/><p layer='copper1' svgId='connector2pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector3' name='H_VDD' type='male'>
+   <description>J1 pin 4: Host card-supply sense only (nominal 3.3 V); drives Q1 gate and is not a local power input</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector3pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector3pin' terminalId='connector3terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector3pad'/><p layer='copper1' svgId='connector3pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector4' name='H_GND' type='male'>
+   <description>J1 pin 5: Host ground; directly common with F_GND</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector4pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector4pin' terminalId='connector4terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector4pad'/><p layer='copper1' svgId='connector4pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector5' name='F_CLK' type='male'>
+   <description>J2 pin 1: Local/FPGA SD clock; switched through U1 B1-A1 to H_CLK</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector5pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector5pin' terminalId='connector5terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector5pad'/><p layer='copper1' svgId='connector5pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector6' name='F_CMD' type='male'>
+   <description>J2 pin 2: Local/FPGA SD command; bidirectional, switched through U1 B2-A2 to H_CMD</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector6pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector6pin' terminalId='connector6terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector6pad'/><p layer='copper1' svgId='connector6pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector7' name='F_DAT0' type='male'>
+   <description>J2 pin 3: Local/FPGA SD data bit 0; bidirectional, switched through U1 B3-A3 to H_DAT0</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector7pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector7pin' terminalId='connector7terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector7pad'/><p layer='copper1' svgId='connector7pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector8' name='F_SENSE' type='male'>
+   <description>J2 pin 4: Active-high, local-3.3-V logic indication that H_VDD is present; intended for the diagram&apos;s P1B1 input</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector8pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector8pin' terminalId='connector8terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector8pad'/><p layer='copper1' svgId='connector8pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector9' name='F_3V3' type='male'>
+   <description>J2 pin 5: Local regulated 3.3 V input for U1 and the sense circuitry; never connect directly to H_VDD</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector9pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector9pin' terminalId='connector9terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector9pad'/><p layer='copper1' svgId='connector9pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector10' name='F_GND' type='male'>
+   <description>J2 pin 6: Local ground; directly common with H_GND</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector10pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector10pin' terminalId='connector10terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector10pad'/><p layer='copper1' svgId='connector10pad'/></pcbView>
+   </views>
+  </connector>
+ </connectors>
+ <buses>
+  <bus id='common_ground'><nodeMember connectorId='connector4'/><nodeMember connectorId='connector10'/></bus>
+ </buses>
+</module>

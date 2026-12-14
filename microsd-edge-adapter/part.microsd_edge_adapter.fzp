@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<module fritzingVersion='1.0.0' moduleId='MicroSDEdgeAdapterModuleID'>
+ <version>1</version>
+ <title>microSD Card Edge Adapter</title>
+ <label>microSD edge</label>
+ <date>2026-12-14</date>
+ <author>fritzing-parts-extra, derived from SparkFun's microSD Sniffer Eagle source</author>
+ <url>https://github.com/sparkfun/MicroSD_Sniffer/tree/cb837970e6bd69acb9d3e0466fef1f0d04ab7078</url>
+ <tags><tag>microSD</tag><tag>SD card</tag><tag>card edge</tag><tag>adapter</tag><tag>SPI</tag></tags>
+ <properties>
+  <property name='family'>microSD card</property>
+  <property name='variant'>male edge adapter</property>
+ </properties>
+ <description>An eight-contact microSD male card edge shown from the contact side, with the contact edge up and the side notch at left. Contacts run left-to-right as 1 through 8: DAT2, DAT3/CD, CMD, VDD, CLK, VSS, DAT0 and DAT1. Outline and contact geometry are derived from SparkFun's microSD Sniffer Eagle package at commit cb837970e6bd69acb9d3e0466fef1f0d04ab7078, licensed CC BY-SA 4.0.</description>
+ <views>
+  <iconView><layers image='icon/microsd_edge_adapter_breadboard.svg'><layer layerId='icon'/></layers></iconView>
+  <breadboardView><layers image='breadboard/microsd_edge_adapter_breadboard.svg'><layer layerId='breadboard'/></layers></breadboardView>
+  <schematicView><layers image='schematic/microsd_edge_adapter_schematic.svg'><layer layerId='schematic'/></layers></schematicView>
+  <pcbView><layers image='pcb/microsd_edge_adapter_pcb.svg'><layer layerId='silkscreen'/><layer layerId='copper0'/></layers></pcbView>
+ </views>
+ <connectors>
+  <connector id='connector0' name='DAT2' type='male'>
+   <description>microSD pin 1: Data 2 in SD mode; unused in SPI mode</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector0pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector0pin' terminalId='connector0terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector0pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector1' name='DAT3/CD' type='male'>
+   <description>microSD pin 2: Data 3/card detect in SD mode; chip select (CS) in SPI mode</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector1pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector1pin' terminalId='connector1terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector1pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector2' name='CMD' type='male'>
+   <description>microSD pin 3: Command in SD mode; data in (MOSI/DI) in SPI mode</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector2pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector2pin' terminalId='connector2terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector2pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector3' name='VDD' type='male'>
+   <description>microSD pin 4: Card supply, normally 2.7-3.6 V</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector3pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector3pin' terminalId='connector3terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector3pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector4' name='CLK' type='male'>
+   <description>microSD pin 5: Clock</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector4pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector4pin' terminalId='connector4terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector4pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector5' name='VSS' type='male'>
+   <description>microSD pin 6: Ground</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector5pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector5pin' terminalId='connector5terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector5pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector6' name='DAT0' type='male'>
+   <description>microSD pin 7: Data 0 in SD mode; data out (MISO/DO) in SPI mode</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector6pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector6pin' terminalId='connector6terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector6pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector7' name='DAT1' type='male'>
+   <description>microSD pin 8: Data 1 in SD mode; unused in SPI mode</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector7pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector7pin' terminalId='connector7terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector7pad'/></pcbView>
+   </views>
+  </connector>
+ </connectors>
+</module>
