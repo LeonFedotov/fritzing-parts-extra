@@ -1,0 +1,324 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns='http://www.w3.org/2000/svg' width='5.740in' height='3.240in' viewBox='0 0 574 324'>
+ <g id='schematic'>
+  <rect x='18' y='8' width='158' height='70' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='97' y='15.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>J21 · PMOD1A</text>
+  <line id='connector0pin' x1='7' y1='24.5' x2='18' y2='24.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector0terminal' x='7' y='24.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='26.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P1A1</text>
+  <line id='connector6pin' x1='176' y1='24.5' x2='187' y2='24.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector6terminal' x='186.2' y='24.1' width='0.8' height='0.8' fill='none'/>
+  <text x='173' y='26.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P1A7</text>
+  <line id='connector1pin' x1='7' y1='33.5' x2='18' y2='33.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector1terminal' x='7' y='33.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='35.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P1A2</text>
+  <line id='connector7pin' x1='176' y1='33.5' x2='187' y2='33.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector7terminal' x='186.2' y='33.1' width='0.8' height='0.8' fill='none'/>
+  <text x='173' y='35.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P1A8</text>
+  <line id='connector2pin' x1='7' y1='42.5' x2='18' y2='42.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector2terminal' x='7' y='42.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='44.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P1A3</text>
+  <line id='connector8pin' x1='176' y1='42.5' x2='187' y2='42.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector8terminal' x='186.2' y='42.1' width='0.8' height='0.8' fill='none'/>
+  <text x='173' y='44.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P1A9</text>
+  <line id='connector3pin' x1='7' y1='51.5' x2='18' y2='51.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector3terminal' x='7' y='51.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='53.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P1A4</text>
+  <line id='connector9pin' x1='176' y1='51.5' x2='187' y2='51.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector9terminal' x='186.2' y='51.1' width='0.8' height='0.8' fill='none'/>
+  <text x='173' y='53.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P1A10</text>
+  <line id='connector4pin' x1='7' y1='60.5' x2='18' y2='60.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector4terminal' x='7' y='60.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='62.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>GND</text>
+  <line id='connector10pin' x1='176' y1='60.5' x2='187' y2='60.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector10terminal' x='186.2' y='60.1' width='0.8' height='0.8' fill='none'/>
+  <text x='173' y='62.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>GND</text>
+  <line id='connector5pin' x1='7' y1='69.5' x2='18' y2='69.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector5terminal' x='7' y='69.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='71.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>3V3</text>
+  <line id='connector11pin' x1='176' y1='69.5' x2='187' y2='69.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector11terminal' x='186.2' y='69.1' width='0.8' height='0.8' fill='none'/>
+  <text x='173' y='71.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>3V3</text>
+  <rect x='18' y='86' width='158' height='70' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='97' y='93.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>J22 · PMOD1B</text>
+  <line id='connector12pin' x1='7' y1='102.5' x2='18' y2='102.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector12terminal' x='7' y='102.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='104.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P1B1</text>
+  <line id='connector18pin' x1='176' y1='102.5' x2='187' y2='102.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector18terminal' x='186.2' y='102.1' width='0.8' height='0.8' fill='none'/>
+  <text x='173' y='104.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P1B7</text>
+  <line id='connector13pin' x1='7' y1='111.5' x2='18' y2='111.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector13terminal' x='7' y='111.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='113.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P1B2</text>
+  <line id='connector19pin' x1='176' y1='111.5' x2='187' y2='111.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector19terminal' x='186.2' y='111.1' width='0.8' height='0.8' fill='none'/>
+  <text x='173' y='113.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P1B8</text>
+  <line id='connector14pin' x1='7' y1='120.5' x2='18' y2='120.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector14terminal' x='7' y='120.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='122.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P1B3</text>
+  <line id='connector20pin' x1='176' y1='120.5' x2='187' y2='120.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector20terminal' x='186.2' y='120.1' width='0.8' height='0.8' fill='none'/>
+  <text x='173' y='122.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P1B9</text>
+  <line id='connector15pin' x1='7' y1='129.5' x2='18' y2='129.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector15terminal' x='7' y='129.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='131.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P1B4</text>
+  <line id='connector21pin' x1='176' y1='129.5' x2='187' y2='129.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector21terminal' x='186.2' y='129.1' width='0.8' height='0.8' fill='none'/>
+  <text x='173' y='131.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P1B10</text>
+  <line id='connector16pin' x1='7' y1='138.5' x2='18' y2='138.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector16terminal' x='7' y='138.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='140.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>GND</text>
+  <line id='connector22pin' x1='176' y1='138.5' x2='187' y2='138.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector22terminal' x='186.2' y='138.1' width='0.8' height='0.8' fill='none'/>
+  <text x='173' y='140.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>GND</text>
+  <line id='connector17pin' x1='7' y1='147.5' x2='18' y2='147.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector17terminal' x='7' y='147.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='149.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>3V3</text>
+  <line id='connector23pin' x1='176' y1='147.5' x2='187' y2='147.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector23terminal' x='186.2' y='147.1' width='0.8' height='0.8' fill='none'/>
+  <text x='173' y='149.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>3V3</text>
+  <rect x='18' y='164' width='158' height='79' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='97' y='171.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>J20 · QSPI FLASH</text>
+  <line id='connector48pin' x1='7' y1='180.5' x2='18' y2='180.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector48terminal' x='7' y='180.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='182.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>FLASH_CS</text>
+  <line id='connector49pin' x1='7' y1='189.5' x2='18' y2='189.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector49terminal' x='7' y='189.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='191.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>FLASH_SCK</text>
+  <line id='connector50pin' x1='7' y1='198.5' x2='18' y2='198.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector50terminal' x='7' y='198.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='200.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>FLASH_IO0</text>
+  <line id='connector51pin' x1='7' y1='207.5' x2='18' y2='207.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector51terminal' x='7' y='207.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='209.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>FLASH_IO1</text>
+  <line id='connector52pin' x1='7' y1='216.5' x2='18' y2='216.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector52terminal' x='7' y='216.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='218.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>FLASH_IO2</text>
+  <line id='connector53pin' x1='7' y1='225.5' x2='18' y2='225.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector53terminal' x='7' y='225.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='227.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>FLASH_IO3</text>
+  <line id='connector54pin' x1='7' y1='234.5' x2='18' y2='234.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector54terminal' x='7' y='234.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='236.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>GND</text>
+  <rect x='18' y='251' width='158' height='61' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='97' y='258.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>TEST / SOLDER PADS</text>
+  <line id='connector92pin' x1='7' y1='267.5' x2='18' y2='267.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector92terminal' x='7' y='267.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='269.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>5V_TEST</text>
+  <line id='connector93pin' x1='7' y1='276.5' x2='18' y2='276.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector93terminal' x='7' y='276.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='278.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>USB_D-</text>
+  <line id='connector94pin' x1='7' y1='285.5' x2='18' y2='285.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector94terminal' x='7' y='285.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='287.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>USB_D+</text>
+  <line id='connector95pin' x1='7' y1='294.5' x2='18' y2='294.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector95terminal' x='7' y='294.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='296.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>GND_TEST</text>
+  <line id='connector96pin' x1='7' y1='303.5' x2='18' y2='303.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector96terminal' x='7' y='303.1' width='0.8' height='0.8' fill='none'/>
+  <text x='21' y='305.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>RAM_CS/LEDG</text>
+  <rect x='208' y='8' width='158' height='70' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='287' y='15.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>J23 · PMOD2 SOCKET</text>
+  <line id='connector24pin' x1='197' y1='24.5' x2='208' y2='24.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector24terminal' x='197' y='24.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='26.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P2_1</text>
+  <line id='connector30pin' x1='366' y1='24.5' x2='377' y2='24.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector30terminal' x='376.2' y='24.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='26.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P2_7</text>
+  <line id='connector25pin' x1='197' y1='33.5' x2='208' y2='33.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector25terminal' x='197' y='33.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='35.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P2_2</text>
+  <line id='connector31pin' x1='366' y1='33.5' x2='377' y2='33.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector31terminal' x='376.2' y='33.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='35.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P2_8</text>
+  <line id='connector26pin' x1='197' y1='42.5' x2='208' y2='42.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector26terminal' x='197' y='42.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='44.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P2_3</text>
+  <line id='connector32pin' x1='366' y1='42.5' x2='377' y2='42.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector32terminal' x='376.2' y='42.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='44.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P2_9</text>
+  <line id='connector27pin' x1='197' y1='51.5' x2='208' y2='51.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector27terminal' x='197' y='51.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='53.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P2_4</text>
+  <line id='connector33pin' x1='366' y1='51.5' x2='377' y2='51.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector33terminal' x='376.2' y='51.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='53.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P2_10</text>
+  <line id='connector28pin' x1='197' y1='60.5' x2='208' y2='60.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector28terminal' x='197' y='60.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='62.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>GND</text>
+  <line id='connector34pin' x1='366' y1='60.5' x2='377' y2='60.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector34terminal' x='376.2' y='60.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='62.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>GND</text>
+  <line id='connector29pin' x1='197' y1='69.5' x2='208' y2='69.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector29terminal' x='197' y='69.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='71.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>3V3</text>
+  <line id='connector35pin' x1='366' y1='69.5' x2='377' y2='69.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector35terminal' x='376.2' y='69.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='71.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>3V3</text>
+  <rect x='208' y='86' width='158' height='70' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='287' y='93.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>J24 · SNAP-OFF PMOD</text>
+  <line id='connector36pin' x1='197' y1='102.5' x2='208' y2='102.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector36terminal' x='197' y='102.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='104.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P2_1</text>
+  <line id='connector42pin' x1='366' y1='102.5' x2='377' y2='102.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector42terminal' x='376.2' y='102.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='104.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P2_7</text>
+  <line id='connector37pin' x1='197' y1='111.5' x2='208' y2='111.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector37terminal' x='197' y='111.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='113.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P2_2</text>
+  <line id='connector43pin' x1='366' y1='111.5' x2='377' y2='111.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector43terminal' x='376.2' y='111.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='113.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P2_8</text>
+  <line id='connector38pin' x1='197' y1='120.5' x2='208' y2='120.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector38terminal' x='197' y='120.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='122.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P2_3</text>
+  <line id='connector44pin' x1='366' y1='120.5' x2='377' y2='120.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector44terminal' x='376.2' y='120.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='122.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P2_9</text>
+  <line id='connector39pin' x1='197' y1='129.5' x2='208' y2='129.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector39terminal' x='197' y='129.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='131.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>P2_4</text>
+  <line id='connector45pin' x1='366' y1='129.5' x2='377' y2='129.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector45terminal' x='376.2' y='129.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='131.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>P2_10</text>
+  <line id='connector40pin' x1='197' y1='138.5' x2='208' y2='138.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector40terminal' x='197' y='138.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='140.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>GND</text>
+  <line id='connector46pin' x1='366' y1='138.5' x2='377' y2='138.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector46terminal' x='376.2' y='138.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='140.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>GND</text>
+  <line id='connector41pin' x1='197' y1='147.5' x2='208' y2='147.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector41terminal' x='197' y='147.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='149.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>3V3</text>
+  <line id='connector47pin' x1='366' y1='147.5' x2='377' y2='147.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector47terminal' x='376.2' y='147.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='149.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>3V3</text>
+  <rect x='208' y='164' width='158' height='52' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='287' y='171.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>J25 · RGB / POWER</text>
+  <line id='connector55pin' x1='197' y1='180.5' x2='208' y2='180.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector55terminal' x='197' y='180.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='182.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>RGB1</text>
+  <line id='connector56pin' x1='366' y1='180.5' x2='377' y2='180.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector56terminal' x='376.2' y='180.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='182.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>RGB0</text>
+  <line id='connector57pin' x1='197' y1='189.5' x2='208' y2='189.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector57terminal' x='197' y='189.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='191.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>1V2</text>
+  <line id='connector58pin' x1='366' y1='189.5' x2='377' y2='189.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector58terminal' x='376.2' y='189.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='191.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>RGB2</text>
+  <line id='connector59pin' x1='197' y1='198.5' x2='208' y2='198.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector59terminal' x='197' y='198.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='200.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>GND</text>
+  <line id='connector60pin' x1='366' y1='198.5' x2='377' y2='198.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector60terminal' x='376.2' y='198.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='200.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>GND</text>
+  <line id='connector61pin' x1='197' y1='207.5' x2='208' y2='207.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector61terminal' x='197' y='207.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='209.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>5V</text>
+  <line id='connector62pin' x1='366' y1='207.5' x2='377' y2='207.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector62terminal' x='376.2' y='207.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='209.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>3V3</text>
+  <rect x='208' y='224' width='158' height='25' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='287' y='231.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>J26 · 5V AUX</text>
+  <line id='connector63pin' x1='197' y1='240.5' x2='208' y2='240.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector63terminal' x='197' y='240.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='242.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>5V</text>
+  <line id='connector64pin' x1='366' y1='240.5' x2='377' y2='240.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector64terminal' x='376.2' y='240.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='242.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>GND</text>
+  <rect x='208' y='257' width='158' height='25' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='287' y='264.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>J27 · 5V AUX</text>
+  <line id='connector65pin' x1='197' y1='273.5' x2='208' y2='273.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector65terminal' x='197' y='273.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='275.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>5V</text>
+  <line id='connector66pin' x1='366' y1='273.5' x2='377' y2='273.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector66terminal' x='376.2' y='273.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='275.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>GND</text>
+  <rect x='208' y='290' width='158' height='25' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='287' y='297.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>J28 · CRESET</text>
+  <line id='connector67pin' x1='197' y1='306.5' x2='208' y2='306.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector67terminal' x='197' y='306.1' width='0.8' height='0.8' fill='none'/>
+  <text x='211' y='308.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>CRESET</text>
+  <line id='connector68pin' x1='366' y1='306.5' x2='377' y2='306.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector68terminal' x='376.2' y='306.1' width='0.8' height='0.8' fill='none'/>
+  <text x='363' y='308.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>GND</text>
+  <rect x='398' y='8' width='158' height='52' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='477' y='15.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>J31 · WS2812 EAR</text>
+  <line id='connector69pin' x1='387' y1='24.5' x2='398' y2='24.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector69terminal' x='387' y='24.1' width='0.8' height='0.8' fill='none'/>
+  <text x='401' y='26.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>ET_OD1_NC</text>
+  <line id='connector70pin' x1='556' y1='24.5' x2='567' y2='24.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector70terminal' x='566.2' y='24.1' width='0.8' height='0.8' fill='none'/>
+  <text x='553' y='26.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>ET_OD0</text>
+  <line id='connector71pin' x1='387' y1='33.5' x2='398' y2='33.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector71terminal' x='387' y='33.1' width='0.8' height='0.8' fill='none'/>
+  <text x='401' y='35.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>ET_1V2_NC</text>
+  <line id='connector72pin' x1='556' y1='33.5' x2='567' y2='33.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector72terminal' x='566.2' y='33.1' width='0.8' height='0.8' fill='none'/>
+  <text x='553' y='35.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>ET_OD2_NC</text>
+  <line id='connector73pin' x1='387' y1='42.5' x2='398' y2='42.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector73terminal' x='387' y='42.1' width='0.8' height='0.8' fill='none'/>
+  <text x='401' y='44.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>ET_GND</text>
+  <line id='connector74pin' x1='556' y1='42.5' x2='567' y2='42.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector74terminal' x='566.2' y='42.1' width='0.8' height='0.8' fill='none'/>
+  <text x='553' y='44.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>ET_GND</text>
+  <line id='connector75pin' x1='387' y1='51.5' x2='398' y2='51.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector75terminal' x='387' y='51.1' width='0.8' height='0.8' fill='none'/>
+  <text x='401' y='53.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>ET_5V</text>
+  <line id='connector76pin' x1='556' y1='51.5' x2='567' y2='51.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector76terminal' x='566.2' y='51.1' width='0.8' height='0.8' fill='none'/>
+  <text x='553' y='53.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>ET_3V3</text>
+  <rect x='398' y='68' width='158' height='43' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='477' y='75.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>J32 · WS2812</text>
+  <line id='connector77pin' x1='387' y1='84.5' x2='398' y2='84.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector77terminal' x='387' y='84.1' width='0.8' height='0.8' fill='none'/>
+  <text x='401' y='86.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>ET_GND</text>
+  <line id='connector78pin' x1='387' y1='93.5' x2='398' y2='93.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector78terminal' x='387' y='93.1' width='0.8' height='0.8' fill='none'/>
+  <text x='401' y='95.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>ET_O0</text>
+  <line id='connector79pin' x1='387' y1='102.5' x2='398' y2='102.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector79terminal' x='387' y='102.1' width='0.8' height='0.8' fill='none'/>
+  <text x='401' y='104.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>ET_5V</text>
+  <rect x='398' y='119' width='158' height='52' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='477' y='126.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>J33 · SAO/I2C EAR</text>
+  <line id='connector80pin' x1='387' y1='135.5' x2='398' y2='135.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector80terminal' x='387' y='135.1' width='0.8' height='0.8' fill='none'/>
+  <text x='401' y='137.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>EB_OD1</text>
+  <line id='connector81pin' x1='556' y1='135.5' x2='567' y2='135.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector81terminal' x='566.2' y='135.1' width='0.8' height='0.8' fill='none'/>
+  <text x='553' y='137.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>EB_OD0</text>
+  <line id='connector82pin' x1='387' y1='144.5' x2='398' y2='144.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector82terminal' x='387' y='144.1' width='0.8' height='0.8' fill='none'/>
+  <text x='401' y='146.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>EB_1V2_NC</text>
+  <line id='connector83pin' x1='556' y1='144.5' x2='567' y2='144.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector83terminal' x='566.2' y='144.1' width='0.8' height='0.8' fill='none'/>
+  <text x='553' y='146.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>EB_OD2_NC</text>
+  <line id='connector84pin' x1='387' y1='153.5' x2='398' y2='153.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector84terminal' x='387' y='153.1' width='0.8' height='0.8' fill='none'/>
+  <text x='401' y='155.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>EB_GND</text>
+  <line id='connector85pin' x1='556' y1='153.5' x2='567' y2='153.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector85terminal' x='566.2' y='153.1' width='0.8' height='0.8' fill='none'/>
+  <text x='553' y='155.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>EB_GND</text>
+  <line id='connector86pin' x1='387' y1='162.5' x2='398' y2='162.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector86terminal' x='387' y='162.1' width='0.8' height='0.8' fill='none'/>
+  <text x='401' y='164.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>EB_5V_NC</text>
+  <line id='connector87pin' x1='556' y1='162.5' x2='567' y2='162.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector87terminal' x='566.2' y='162.1' width='0.8' height='0.8' fill='none'/>
+  <text x='553' y='164.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>EB_3V3</text>
+  <rect x='398' y='179' width='158' height='34' rx='1.5' fill='#fff' stroke='#000' stroke-width='0.8'/>
+  <text x='477' y='186.5' font-family='Droid Sans, sans-serif' font-size='5.5' font-weight='bold' text-anchor='middle'>J34 · SAO/I2C</text>
+  <line id='connector88pin' x1='387' y1='195.5' x2='398' y2='195.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector88terminal' x='387' y='195.1' width='0.8' height='0.8' fill='none'/>
+  <text x='401' y='197.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>EB_3V3</text>
+  <line id='connector89pin' x1='556' y1='195.5' x2='567' y2='195.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector89terminal' x='566.2' y='195.1' width='0.8' height='0.8' fill='none'/>
+  <text x='553' y='197.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>EB_OD0</text>
+  <line id='connector90pin' x1='387' y1='204.5' x2='398' y2='204.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector90terminal' x='387' y='204.1' width='0.8' height='0.8' fill='none'/>
+  <text x='401' y='206.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='start'>EB_GND</text>
+  <line id='connector91pin' x1='556' y1='204.5' x2='567' y2='204.5' stroke='#000' stroke-width='0.8'/>
+  <rect id='connector91terminal' x='566.2' y='204.1' width='0.8' height='0.8' fill='none'/>
+  <text x='553' y='206.3' font-family='Droid Sans, sans-serif' font-size='4.5' text-anchor='end'>EB_OD1</text>
+ </g>
+</svg>

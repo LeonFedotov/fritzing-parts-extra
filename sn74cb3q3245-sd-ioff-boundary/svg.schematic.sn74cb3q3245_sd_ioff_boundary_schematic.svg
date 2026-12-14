@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns='http://www.w3.org/2000/svg' width='2.4in' height='1.7in' viewBox='0 0 240 170'>
+<g id='schematic'>
+<rect x='20.0' y='10.0' width='200.0' height='150.0' rx='3' fill='#fff' stroke='#000' stroke-width='1.2'/>
+<text x='120' y='22' font-family='Droid Sans' font-size='8' font-weight='bold' text-anchor='middle'>SD Ioff Boundary · Rev 0</text>
+<text x='120' y='32' font-family='Droid Sans' font-size='6.4' text-anchor='middle'>SN74CB3Q3245 · /OE defaults HIGH (off)</text>
+<text x='120' y='70' font-family='Droid Sans' font-size='6.2' text-anchor='middle'>CLK · CMD · DAT0</text>
+<text x='120' y='79' font-family='Droid Sans' font-size='6.2' text-anchor='middle'>bidirectional switched paths</text>
+<text x='120' y='106' font-family='Droid Sans' font-size='6.2' text-anchor='middle'>F_SENSE: HIGH = H_VDD present</text>
+<text x='120' y='153' font-family='Droid Sans' font-size='6.2' font-weight='bold' fill='#b42318' text-anchor='middle'>EXPERIMENTAL / UNBUILT · COMMON GROUND</text>
+<line id='connector0pin' x1='0' y1='46' x2='20.0' y2='46' stroke='#000' stroke-width='1.2'/>
+<rect id='connector0terminal' x='0' y='45.5' width='1' height='1' fill='none'/>
+<text x='23.0' y='48.5' font-family='Droid Sans' font-size='7' text-anchor='start'>H_CLK</text>
+<line id='connector1pin' x1='0' y1='69' x2='20.0' y2='69' stroke='#000' stroke-width='1.2'/>
+<rect id='connector1terminal' x='0' y='68.5' width='1' height='1' fill='none'/>
+<text x='23.0' y='71.5' font-family='Droid Sans' font-size='7' text-anchor='start'>H_CMD</text>
+<line id='connector2pin' x1='0' y1='92' x2='20.0' y2='92' stroke='#000' stroke-width='1.2'/>
+<rect id='connector2terminal' x='0' y='91.5' width='1' height='1' fill='none'/>
+<text x='23.0' y='94.5' font-family='Droid Sans' font-size='7' text-anchor='start'>H_DAT0</text>
+<line id='connector3pin' x1='0' y1='115' x2='20.0' y2='115' stroke='#000' stroke-width='1.2'/>
+<rect id='connector3terminal' x='0' y='114.5' width='1' height='1' fill='none'/>
+<text x='23.0' y='117.5' font-family='Droid Sans' font-size='7' text-anchor='start'>H_VDD</text>
+<line id='connector4pin' x1='0' y1='138' x2='20.0' y2='138' stroke='#000' stroke-width='1.2'/>
+<rect id='connector4terminal' x='0' y='137.5' width='1' height='1' fill='none'/>
+<text x='23.0' y='140.5' font-family='Droid Sans' font-size='7' text-anchor='start'>H_GND</text>
+<line id='connector5pin' x1='220.0' y1='42' x2='240.0' y2='42' stroke='#000' stroke-width='1.2'/>
+<rect id='connector5terminal' x='239.0' y='41.5' width='1' height='1' fill='none'/>
+<text x='217.0' y='44.5' font-family='Droid Sans' font-size='7' text-anchor='end'>F_CLK</text>
+<line id='connector6pin' x1='220.0' y1='61' x2='240.0' y2='61' stroke='#000' stroke-width='1.2'/>
+<rect id='connector6terminal' x='239.0' y='60.5' width='1' height='1' fill='none'/>
+<text x='217.0' y='63.5' font-family='Droid Sans' font-size='7' text-anchor='end'>F_CMD</text>
+<line id='connector7pin' x1='220.0' y1='80' x2='240.0' y2='80' stroke='#000' stroke-width='1.2'/>
+<rect id='connector7terminal' x='239.0' y='79.5' width='1' height='1' fill='none'/>
+<text x='217.0' y='82.5' font-family='Droid Sans' font-size='7' text-anchor='end'>F_DAT0</text>
+<line id='connector8pin' x1='220.0' y1='99' x2='240.0' y2='99' stroke='#000' stroke-width='1.2'/>
+<rect id='connector8terminal' x='239.0' y='98.5' width='1' height='1' fill='none'/>
+<text x='217.0' y='101.5' font-family='Droid Sans' font-size='7' text-anchor='end'>F_SENSE</text>
+<line id='connector9pin' x1='220.0' y1='118' x2='240.0' y2='118' stroke='#000' stroke-width='1.2'/>
+<rect id='connector9terminal' x='239.0' y='117.5' width='1' height='1' fill='none'/>
+<text x='217.0' y='120.5' font-family='Droid Sans' font-size='7' text-anchor='end'>F_3V3</text>
+<line id='connector10pin' x1='220.0' y1='137' x2='240.0' y2='137' stroke='#000' stroke-width='1.2'/>
+<rect id='connector10terminal' x='239.0' y='136.5' width='1' height='1' fill='none'/>
+<text x='217.0' y='139.5' font-family='Droid Sans' font-size='7' text-anchor='end'>F_GND</text>
+</g>
+</svg>

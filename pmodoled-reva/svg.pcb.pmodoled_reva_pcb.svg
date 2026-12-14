@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Module geometry: exact PCB envelope and 2x6 drill grid from official STEP CAD. -->
+<svg xmlns='http://www.w3.org/2000/svg' width='1.800000in' height='0.800000in' viewBox='0 0 45.72 20.32'>
+<g id='silkscreen'>
+<path d='M0,0 H45.72 V20.32 H0 Z' fill='none' stroke='#000' stroke-width='0.2'/>
+<rect x='0.65' y='2.55' width='7.05' height='15.22' fill='none' stroke='#000' stroke-width='0.16'/>
+<path d='M2.1,2.15 L3.81,0.55 L5.52,2.15 Z' fill='#000'/>
+<text x='24.8' y='9.7' font-family='Droid Sans,DejaVu Sans,sans-serif' font-size='1.7' fill='#000' text-anchor='middle'>PmodOLED Rev A</text>
+<text x='24.8' y='12.2' font-family='OCRA,DejaVu Sans Mono,monospace' font-size='1.2' fill='#000' text-anchor='middle'>MODULE GEOMETRY</text>
+</g>
+<g id='copper1'><g id='copper0'>
+<circle id='connector0pad' cx='3.81' cy='3.81' r='0.775' fill='none' stroke='#f7bd13' stroke-width='0.483'/>
+<circle id='connector1pad' cx='3.81' cy='6.35' r='0.775' fill='none' stroke='#f7bd13' stroke-width='0.483'/>
+<circle id='connector2pad' cx='3.81' cy='8.89' r='0.775' fill='none' stroke='#f7bd13' stroke-width='0.483'/>
+<circle id='connector3pad' cx='3.81' cy='11.43' r='0.775' fill='none' stroke='#f7bd13' stroke-width='0.483'/>
+<circle id='connector4pad' cx='3.81' cy='13.97' r='0.775' fill='none' stroke='#f7bd13' stroke-width='0.483'/>
+<circle id='connector5pad' cx='3.81' cy='16.51' r='0.775' fill='none' stroke='#f7bd13' stroke-width='0.483'/>
+<circle id='connector6pad' cx='6.35' cy='3.81' r='0.775' fill='none' stroke='#f7bd13' stroke-width='0.483'/>
+<circle id='connector7pad' cx='6.35' cy='6.35' r='0.775' fill='none' stroke='#f7bd13' stroke-width='0.483'/>
+<circle id='connector8pad' cx='6.35' cy='8.89' r='0.775' fill='none' stroke='#f7bd13' stroke-width='0.483'/>
+<circle id='connector9pad' cx='6.35' cy='11.43' r='0.775' fill='none' stroke='#f7bd13' stroke-width='0.483'/>
+<circle id='connector10pad' cx='6.35' cy='13.97' r='0.775' fill='none' stroke='#f7bd13' stroke-width='0.483'/>
+<circle id='connector11pad' cx='6.35' cy='16.51' r='0.775' fill='none' stroke='#f7bd13' stroke-width='0.483'/>
+</g></g>
+</svg>
