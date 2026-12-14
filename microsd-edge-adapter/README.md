@@ -1,6 +1,7 @@
-# microSD Card Edge Adapter
+# ADSM302 microSD Host Edge Adapter
 
-A general-purpose, eight-contact microSD male card edge. Module id
+A project-specific, eight-contact microSD male card edge whose connector names
+match the Rev1 microscope-side (`H_*`) boundary contract. Module id
 `MicroSDEdgeAdapterModuleID`.
 
 ![The part](preview.png)
@@ -14,20 +15,22 @@ at the top and the side notch at the left. Contacts run left-to-right as pins
 All eight Fritzing connectors are `male`. There is only one supply contact and
 one ground contact, so no electrical bus is needed inside the part.
 
-| microSD pin | Fritzing connector | Name | SD mode | SPI mode |
+| microSD pin | Fritzing connector | Name | Native-SD role | Rev1 connection |
 |---:|---|---|---|---|
-| 1 | `connector0` | `DAT2` | data 2 | unused |
-| 2 | `connector1` | `DAT3/CD` | data 3 / card detect | CS |
-| 3 | `connector2` | `CMD` | command | MOSI / DI |
-| 4 | `connector3` | `VDD` | supply, normally 2.7–3.6 V | supply, normally 2.7–3.6 V |
-| 5 | `connector4` | `CLK` | clock | SCLK |
-| 6 | `connector5` | `VSS` | ground | ground |
-| 7 | `connector6` | `DAT0` | data 0 | MISO / DO |
-| 8 | `connector7` | `DAT1` | data 1 | unused |
+| 1 | `connector0` | `H_DAT2` | native-SD data lane 2 | boundary `H_DAT2` |
+| 2 | `connector1` | `H_DAT3` | native-SD data lane 3 | boundary `H_DAT3`; not mechanical card detect |
+| 3 | `connector2` | `H_CMD` | native-SD command | boundary `H_CMD` |
+| 4 | `connector3` | `H_VDD` | host SD supply | **sense/reference only**; never local power |
+| 5 | `connector4` | `H_CLK` | host-driven clock | boundary `H_CLK` |
+| 6 | `connector5` | `H_GND` | signal ground | boundary `H_GND` |
+| 7 | `connector6` | `H_DAT0` | native-SD data lane 0 | boundary `H_DAT0` |
+| 8 | `connector7` | `H_DAT1` | native-SD data lane 1 | boundary `H_DAT1` |
 
-The part is only a passive edge geometry; it does not add level shifting,
-series resistance, pull-ups, ESD protection or power regulation. Ordinary
-microSD cards are not 5 V logic devices.
+The part is only a passive edge geometry; it does not add Ioff isolation,
+level shifting, series resistance, pull-ups, ESD protection or regulation.
+The `H_VDD` name documents the microscope's rail; it does not authorize using
+that rail to power the FPGA or ESP32. Powered use requires the separate Rev1
+six-line boundary and its completed bench-acceptance gates.
 
 ## Source-exact geometry
 
@@ -56,7 +59,7 @@ not cut the host PCB into a microSD-card shape; create that board contour
 separately. Card-edge fabrication also depends on board thickness, bevel,
 plating and mechanical tolerances, which must be confirmed before ordering.
 A card-shaped PCB must also actuate any mechanical card-detect switch in the
-socket; that switch is separate from the electrical `DAT3/CD` contact.
+socket; that switch is separate from the electrical `H_DAT3` contact.
 
 ## Rebuilding from the source
 

@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<module fritzingVersion='1.0.0' moduleId='SN74CB3Q3245SDIoffBoundaryExperimentalRev0ModuleID'>
+<module fritzingVersion='1.0.0' moduleId='SN74CB3Q3245SDIoffBoundaryExperimentalRev1ModuleID'>
  <version>1</version>
- <title>SN74CB3Q3245 SD Ioff Boundary (Experimental Rev 0)</title>
- <label>SD Ioff</label>
+ <title>SN74CB3Q3245 SD Ioff Boundary (Experimental Rev 1)</title>
+ <label>SD Ioff Rev1</label>
  <date>2026-12-14</date>
  <author>fritzing-parts-extra contributors</author>
  <url>https://www.ti.com/lit/ds/symlink/sn74cb3q3245.pdf</url>
- <tags><tag>SN74CB3Q3245</tag><tag>SD</tag><tag>SPI</tag><tag>Ioff</tag><tag>bus switch</tag><tag>FPGA</tag><tag>experimental</tag></tags>
+ <tags><tag>SN74CB3Q3245</tag><tag>SD</tag><tag>four-bit</tag><tag>Ioff</tag><tag>bus switch</tag><tag>FPGA</tag><tag>experimental</tag></tags>
  <properties>
   <property name='family'>SD Ioff boundary module</property>
-  <property name='variant'>Experimental Rev 0</property>
-  <property name='status'>EXPERIMENTAL / UNBUILT</property>
+  <property name='variant'>Experimental Rev 1</property>
+  <property name='status'>EXPERIMENTAL / UNBUILT / NOT FABRICATION READY</property>
   <property name='license'>CC BY-SA 4.0</property>
  </properties>
- <description>EXPERIMENTAL / UNBUILT Rev-0 reference-board concept. Three SD lines (CLK, CMD and DAT0) cross an SN74CB3Q3245 partial-power-down/Ioff bus switch. R1 holds /OE high (off) from local F_3V3; host H_VDD drives Q1 to pull /OE low. Q2 and R3 provide active-high local F_SENSE. H_GND and F_GND are directly common: this is not galvanic isolation and not a voltage-level translator. Header geometry and circuit values are provisional.</description>
+ <description>EXPERIMENTAL / UNBUILT / NOT FABRICATION READY Rev-1 module concept. CLK, CMD and DAT0..3 cross six SN74CB3Q3245 Ioff channels. /OE defaults high and three hardware gates require supervised host power, supervised local power and FPGA_ARM. A host-referenced 47-kOhm DAT3 startup pull-up is optically disconnected by qualified F_PU_OFF after ACMD42. H_GND and F_GND are common; this is not galvanic isolation or a level translator.</description>
  <views>
   <iconView><layers image='icon/sn74cb3q3245_sd_ioff_boundary_breadboard.svg'><layer layerId='icon'/></layers></iconView>
   <breadboardView><layers image='breadboard/sn74cb3q3245_sd_ioff_boundary_breadboard.svg'><layer layerId='breadboard'/></layers></breadboardView>
@@ -21,24 +21,24 @@
   <pcbView><layers image='pcb/sn74cb3q3245_sd_ioff_boundary_pcb.svg'><layer layerId='copper0'/><layer layerId='silkscreen'/><layer layerId='copper1'/></layers></pcbView>
  </views>
  <connectors>
-  <connector id='connector0' name='H_CLK' type='male'>
-   <description>J1 pin 1: Host SD clock; switched through U1 A1-B1 to F_CLK</description>
+  <connector id='connector0' name='H_DAT2' type='male'>
+   <description>J1 pin 1: microSD pin 1 DAT2; U1 A5-B5</description>
    <views>
     <breadboardView><p layer='breadboard' svgId='connector0pin'/></breadboardView>
     <schematicView><p layer='schematic' svgId='connector0pin' terminalId='connector0terminal'/></schematicView>
     <pcbView><p layer='copper0' svgId='connector0pad'/><p layer='copper1' svgId='connector0pad'/></pcbView>
    </views>
   </connector>
-  <connector id='connector1' name='H_CMD' type='male'>
-   <description>J1 pin 2: Host SD command; bidirectional, switched through U1 A2-B2 to F_CMD</description>
+  <connector id='connector1' name='H_DAT3' type='male'>
+   <description>J1 pin 2: microSD pin 2 DAT3; U1 A6-B6 and host-referenced startup pull-up</description>
    <views>
     <breadboardView><p layer='breadboard' svgId='connector1pin'/></breadboardView>
     <schematicView><p layer='schematic' svgId='connector1pin' terminalId='connector1terminal'/></schematicView>
     <pcbView><p layer='copper0' svgId='connector1pad'/><p layer='copper1' svgId='connector1pad'/></pcbView>
    </views>
   </connector>
-  <connector id='connector2' name='H_DAT0' type='male'>
-   <description>J1 pin 3: Host SD data bit 0; bidirectional, switched through U1 A3-B3 to F_DAT0</description>
+  <connector id='connector2' name='H_CMD' type='male'>
+   <description>J1 pin 3: microSD pin 3 CMD; U1 A2-B2</description>
    <views>
     <breadboardView><p layer='breadboard' svgId='connector2pin'/></breadboardView>
     <schematicView><p layer='schematic' svgId='connector2pin' terminalId='connector2terminal'/></schematicView>
@@ -46,71 +46,135 @@
    </views>
   </connector>
   <connector id='connector3' name='H_VDD' type='male'>
-   <description>J1 pin 4: Host card-supply sense only (nominal 3.3 V); drives Q1 gate and is not a local power input</description>
+   <description>J1 pin 4: microSD pin 4; host sense/reference only, never local power</description>
    <views>
     <breadboardView><p layer='breadboard' svgId='connector3pin'/></breadboardView>
     <schematicView><p layer='schematic' svgId='connector3pin' terminalId='connector3terminal'/></schematicView>
     <pcbView><p layer='copper0' svgId='connector3pad'/><p layer='copper1' svgId='connector3pad'/></pcbView>
    </views>
   </connector>
-  <connector id='connector4' name='H_GND' type='male'>
-   <description>J1 pin 5: Host ground; directly common with F_GND</description>
+  <connector id='connector4' name='H_CLK' type='male'>
+   <description>J1 pin 5: microSD pin 5 CLK; U1 A1-B1</description>
    <views>
     <breadboardView><p layer='breadboard' svgId='connector4pin'/></breadboardView>
     <schematicView><p layer='schematic' svgId='connector4pin' terminalId='connector4terminal'/></schematicView>
     <pcbView><p layer='copper0' svgId='connector4pad'/><p layer='copper1' svgId='connector4pad'/></pcbView>
    </views>
   </connector>
-  <connector id='connector5' name='F_CLK' type='male'>
-   <description>J2 pin 1: Local/FPGA SD clock; switched through U1 B1-A1 to H_CLK</description>
+  <connector id='connector5' name='H_GND' type='male'>
+   <description>J1 pin 6: microSD pin 6 common signal ground</description>
    <views>
     <breadboardView><p layer='breadboard' svgId='connector5pin'/></breadboardView>
     <schematicView><p layer='schematic' svgId='connector5pin' terminalId='connector5terminal'/></schematicView>
     <pcbView><p layer='copper0' svgId='connector5pad'/><p layer='copper1' svgId='connector5pad'/></pcbView>
    </views>
   </connector>
-  <connector id='connector6' name='F_CMD' type='male'>
-   <description>J2 pin 2: Local/FPGA SD command; bidirectional, switched through U1 B2-A2 to H_CMD</description>
+  <connector id='connector6' name='H_DAT0' type='male'>
+   <description>J1 pin 7: microSD pin 7 DAT0; U1 A3-B3</description>
    <views>
     <breadboardView><p layer='breadboard' svgId='connector6pin'/></breadboardView>
     <schematicView><p layer='schematic' svgId='connector6pin' terminalId='connector6terminal'/></schematicView>
     <pcbView><p layer='copper0' svgId='connector6pad'/><p layer='copper1' svgId='connector6pad'/></pcbView>
    </views>
   </connector>
-  <connector id='connector7' name='F_DAT0' type='male'>
-   <description>J2 pin 3: Local/FPGA SD data bit 0; bidirectional, switched through U1 B3-A3 to H_DAT0</description>
+  <connector id='connector7' name='H_DAT1' type='male'>
+   <description>J1 pin 8: microSD pin 8 DAT1; U1 A4-B4</description>
    <views>
     <breadboardView><p layer='breadboard' svgId='connector7pin'/></breadboardView>
     <schematicView><p layer='schematic' svgId='connector7pin' terminalId='connector7terminal'/></schematicView>
     <pcbView><p layer='copper0' svgId='connector7pad'/><p layer='copper1' svgId='connector7pad'/></pcbView>
    </views>
   </connector>
-  <connector id='connector8' name='F_SENSE' type='male'>
-   <description>J2 pin 4: Active-high, local-3.3-V logic indication that H_VDD is present; intended for the diagram&apos;s P1B1 input</description>
+  <connector id='connector8' name='F_DAT2' type='male'>
+   <description>J2 pin 1: FPGA SD data lane 2; U1 B5-A5</description>
    <views>
     <breadboardView><p layer='breadboard' svgId='connector8pin'/></breadboardView>
     <schematicView><p layer='schematic' svgId='connector8pin' terminalId='connector8terminal'/></schematicView>
     <pcbView><p layer='copper0' svgId='connector8pad'/><p layer='copper1' svgId='connector8pad'/></pcbView>
    </views>
   </connector>
-  <connector id='connector9' name='F_3V3' type='male'>
-   <description>J2 pin 5: Local regulated 3.3 V input for U1 and the sense circuitry; never connect directly to H_VDD</description>
+  <connector id='connector9' name='F_DAT3' type='male'>
+   <description>J2 pin 2: FPGA SD data lane 3; U1 B6-A6</description>
    <views>
     <breadboardView><p layer='breadboard' svgId='connector9pin'/></breadboardView>
     <schematicView><p layer='schematic' svgId='connector9pin' terminalId='connector9terminal'/></schematicView>
     <pcbView><p layer='copper0' svgId='connector9pad'/><p layer='copper1' svgId='connector9pad'/></pcbView>
    </views>
   </connector>
-  <connector id='connector10' name='F_GND' type='male'>
-   <description>J2 pin 6: Local ground; directly common with H_GND</description>
+  <connector id='connector10' name='F_CMD' type='male'>
+   <description>J2 pin 3: FPGA native-SD command; U1 B2-A2</description>
    <views>
     <breadboardView><p layer='breadboard' svgId='connector10pin'/></breadboardView>
     <schematicView><p layer='schematic' svgId='connector10pin' terminalId='connector10terminal'/></schematicView>
     <pcbView><p layer='copper0' svgId='connector10pad'/><p layer='copper1' svgId='connector10pad'/></pcbView>
    </views>
   </connector>
+  <connector id='connector11' name='F_CLK' type='male'>
+   <description>J2 pin 4: FPGA SD clock input; U1 B1-A1</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector11pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector11pin' terminalId='connector11terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector11pad'/><p layer='copper1' svgId='connector11pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector12' name='F_DAT0' type='male'>
+   <description>J2 pin 5: FPGA SD data lane 0; U1 B3-A3</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector12pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector12pin' terminalId='connector12terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector12pad'/><p layer='copper1' svgId='connector12pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector13' name='F_DAT1' type='male'>
+   <description>J2 pin 6: FPGA SD data lane 1; U1 B4-A4</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector13pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector13pin' terminalId='connector13terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector13pad'/><p layer='copper1' svgId='connector13pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector14' name='F_HOST_ABSENT' type='male'>
+   <description>J2 pin 7: Active-high supervised host-absent output to FPGA</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector14pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector14pin' terminalId='connector14terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector14pad'/><p layer='copper1' svgId='connector14pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector15' name='F_ARM' type='male'>
+   <description>J2 pin 8: Default-low FPGA connection request through commissioning link</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector15pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector15pin' terminalId='connector15terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector15pad'/><p layer='copper1' svgId='connector15pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector16' name='F_PU_OFF' type='male'>
+   <description>J2 pin 9: Active-high optically isolated DAT3 pull-up disconnect request</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector16pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector16pin' terminalId='connector16terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector16pad'/><p layer='copper1' svgId='connector16pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector17' name='F_3V3' type='male'>
+   <description>J2 pin 10: Local regulated 3.3 V; never connect to H_VDD</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector17pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector17pin' terminalId='connector17terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector17pad'/><p layer='copper1' svgId='connector17pad'/></pcbView>
+   </views>
+  </connector>
+  <connector id='connector18' name='F_GND' type='male'>
+   <description>J2 pin 11: Local/common signal ground</description>
+   <views>
+    <breadboardView><p layer='breadboard' svgId='connector18pin'/></breadboardView>
+    <schematicView><p layer='schematic' svgId='connector18pin' terminalId='connector18terminal'/></schematicView>
+    <pcbView><p layer='copper0' svgId='connector18pad'/><p layer='copper1' svgId='connector18pad'/></pcbView>
+   </views>
+  </connector>
  </connectors>
  <buses>
-  <bus id='common_ground'><nodeMember connectorId='connector4'/><nodeMember connectorId='connector10'/></bus>
+  <bus id='common_ground'><nodeMember connectorId='connector5'/><nodeMember connectorId='connector18'/></bus>
  </buses>
 </module>

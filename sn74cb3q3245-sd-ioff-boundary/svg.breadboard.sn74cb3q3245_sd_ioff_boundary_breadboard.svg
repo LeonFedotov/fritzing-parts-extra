@@ -1,95 +1,191 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns='http://www.w3.org/2000/svg' width='1.77165in' height='1.18110in' viewBox='0 0 45 30'>
+<svg xmlns='http://www.w3.org/2000/svg' width='2.75591in' height='1.73228in' viewBox='0 0 70 44'>
 <g id='breadboard'>
-<rect x='0.15' y='0.15' width='44.7' height='29.7' rx='1.5' fill='#176b58' stroke='#0c493c' stroke-width='0.3'/>
-<path d='M1.5,4.4 H43.5' stroke='#d8e2d5' stroke-width='0.16' opacity='0.8'/>
-<text x='22.5' y='2.45' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='1.4' font-weight='bold' fill='#f5f4dc' text-anchor='middle'>SD Ioff BOUNDARY · REV 0</text>
-<text x='22.5' y='29' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='1.0' font-weight='bold' fill='#ffcf5b' text-anchor='middle'>EXPERIMENTAL / UNBUILT</text>
-<rect x='2.54' y='8.65' width='2.54' height='12.7' rx='0.28' fill='#202323' stroke='#111' stroke-width='0.12'/>
-<text x='6' y='6.1' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.95' fill='#f5f4dc' text-anchor='start'>J1 HOST</text>
-<rect x='39.92' y='7.38' width='2.54' height='15.24' rx='0.28' fill='#202323' stroke='#111' stroke-width='0.12'/>
-<text x='39' y='6.1' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.95' fill='#f5f4dc' text-anchor='end'>J2 FPGA</text>
-<rect x='19.6' y='11.965' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='24.7' y='11.965' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='19.6' y='12.615' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='24.7' y='12.615' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='19.6' y='13.265' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='24.7' y='13.265' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='19.6' y='13.915' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='24.7' y='13.915' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='19.6' y='14.565' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='24.7' y='14.565' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='19.6' y='15.215' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='24.7' y='15.215' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='19.6' y='15.865' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='24.7' y='15.865' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='19.6' y='16.515' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='24.7' y='16.515' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='19.6' y='17.165' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='24.7' y='17.165' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='19.6' y='17.815' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='24.7' y='17.815' width='0.7' height='0.22' fill='#c7c9c7'/>
-<rect x='20.3' y='11.75' width='4.4' height='6.5' rx='0.25' fill='#242526' stroke='#111' stroke-width='0.1'/>
-<circle cx='20.95' cy='12.4' r='0.26' fill='#777'/>
-<text x='22.5' y='14.8' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.72' fill='#e6e6e6' text-anchor='middle'>U1</text>
-<text x='22.5' y='15.78' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.52' fill='#aaa' text-anchor='middle'>CB3Q3245</text>
-<rect x='29.5' y='8.775' width='3' height='1.45' rx='0.2' fill='#292a2b' stroke='#111' stroke-width='0.08'/>
-<rect x='29.82' y='10.225' width='0.36' height='0.55' fill='#bbb'/>
-<rect x='30.82' y='10.225' width='0.36' height='0.55' fill='#bbb'/>
-<rect x='31.82' y='10.225' width='0.36' height='0.55' fill='#bbb'/>
-<text x='31' y='9.75' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.65' fill='#ddd' text-anchor='middle'>Q1</text>
-<rect x='29.5' y='17.775' width='3' height='1.45' rx='0.2' fill='#292a2b' stroke='#111' stroke-width='0.08'/>
-<rect x='29.82' y='19.225' width='0.36' height='0.55' fill='#bbb'/>
-<rect x='30.82' y='19.225' width='0.36' height='0.55' fill='#bbb'/>
-<rect x='31.82' y='19.225' width='0.36' height='0.55' fill='#bbb'/>
-<text x='31' y='18.75' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.65' fill='#ddd' text-anchor='middle'>Q2</text>
-<rect x='26.1' y='6.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
-<rect x='26.38' y='6.55' width='1.24' height='0.9' fill='#34312f'/>
-<text x='27' y='6.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R1</text>
-<rect x='34.55' y='8.6' width='0.9' height='1.8' rx='0.12' fill='#d0cec6'/>
-<rect x='34.55' y='8.88' width='0.9' height='1.24' fill='#34312f'/>
-<text x='35' y='8.25' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R2</text>
-<rect x='34.55' y='17.6' width='0.9' height='1.8' rx='0.12' fill='#d0cec6'/>
-<rect x='34.55' y='17.88' width='0.9' height='1.24' fill='#34312f'/>
-<text x='35' y='17.25' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R3</text>
-<rect x='16.6' y='7.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
-<rect x='16.88' y='7.55' width='1.24' height='0.9' fill='#6e4934'/>
-<text x='17.5' y='7.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>C1</text>
-<rect x='16.6' y='21.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
-<rect x='16.88' y='21.55' width='1.24' height='0.9' fill='#6e4934'/>
-<text x='17.5' y='21.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>C2</text>
-<circle id='connector0pin' cx='3.81' cy='9.92' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
-<circle cx='3.81' cy='9.92' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
-<text x='5.31' y='10.23' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8'>H_CLK</text>
-<circle id='connector1pin' cx='3.81' cy='12.46' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
-<circle cx='3.81' cy='12.46' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
-<text x='5.31' y='12.77' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8'>H_CMD</text>
-<circle id='connector2pin' cx='3.81' cy='15' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
-<circle cx='3.81' cy='15' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
-<text x='5.31' y='15.31' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8'>H_DAT0</text>
-<circle id='connector3pin' cx='3.81' cy='17.54' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
-<circle cx='3.81' cy='17.54' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
-<text x='5.31' y='17.85' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8'>H_VDD</text>
-<circle id='connector4pin' cx='3.81' cy='20.08' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
-<circle cx='3.81' cy='20.08' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
-<text x='5.31' y='20.39' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8'>H_GND</text>
-<circle id='connector5pin' cx='41.19' cy='8.65' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
-<circle cx='41.19' cy='8.65' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
-<text x='39.69' y='8.96' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_CLK</text>
-<circle id='connector6pin' cx='41.19' cy='11.19' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
-<circle cx='41.19' cy='11.19' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
-<text x='39.69' y='11.5' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_CMD</text>
-<circle id='connector7pin' cx='41.19' cy='13.73' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
-<circle cx='41.19' cy='13.73' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
-<text x='39.69' y='14.04' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_DAT0</text>
-<circle id='connector8pin' cx='41.19' cy='16.27' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
-<circle cx='41.19' cy='16.27' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
-<text x='39.69' y='16.58' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_SENSE</text>
-<circle id='connector9pin' cx='41.19' cy='18.81' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
-<circle cx='41.19' cy='18.81' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
-<text x='39.69' y='19.12' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_3V3</text>
-<circle id='connector10pin' cx='41.19' cy='21.35' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
-<circle cx='41.19' cy='21.35' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
-<text x='39.69' y='21.66' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_GND</text>
+<rect x='0.15' y='0.15' width='69.7' height='43.7' rx='1.5' fill='#176b58' stroke='#0c493c' stroke-width='0.3'/>
+<path d='M1.5,4.4 H68.5' stroke='#d8e2d5' stroke-width='0.16' opacity='0.8'/>
+<text x='35' y='2.45' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='1.4' font-weight='bold' fill='#f5f4dc' text-anchor='middle'>SD Ioff BOUNDARY · REV 1 · 6-LINE</text>
+<text x='35' y='43' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='1.0' font-weight='bold' fill='#ffcf5b' text-anchor='middle'>EXPERIMENTAL / UNBUILT / NOT FABRICATION READY</text>
+<rect x='2.54' y='9.73' width='2.54' height='20.32' rx='0.28' fill='#202323' stroke='#111' stroke-width='0.12'/>
+<text x='6' y='6.1' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.95' fill='#f5f4dc' text-anchor='start'>J1 HOST / microSD</text>
+<rect x='64.92' y='6.03' width='2.54' height='27.94' rx='0.28' fill='#202323' stroke='#111' stroke-width='0.12'/>
+<text x='64' y='6.1' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.95' fill='#f5f4dc' text-anchor='end'>J2 FPGA / local</text>
+<rect x='32.1' y='18.965' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='37.2' y='18.965' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='32.1' y='19.615' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='37.2' y='19.615' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='32.1' y='20.265' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='37.2' y='20.265' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='32.1' y='20.915' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='37.2' y='20.915' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='32.1' y='21.565' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='37.2' y='21.565' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='32.1' y='22.215' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='37.2' y='22.215' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='32.1' y='22.865' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='37.2' y='22.865' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='32.1' y='23.515' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='37.2' y='23.515' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='32.1' y='24.165' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='37.2' y='24.165' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='32.1' y='24.815' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='37.2' y='24.815' width='0.7' height='0.22' fill='#c7c9c7'/>
+<rect x='32.8' y='18.75' width='4.4' height='6.5' rx='0.25' fill='#242526' stroke='#111' stroke-width='0.1'/>
+<circle cx='33.45' cy='19.4' r='0.26' fill='#777'/>
+<text x='35' y='21.8' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.72' fill='#e6e6e6' text-anchor='middle'>U1</text>
+<text x='35' y='22.78' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.52' fill='#aaa' text-anchor='middle'>CB3Q3245</text>
+<rect x='17.1' y='7.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='17.38' y='7.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='18' y='7.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>U2</text>
+<rect x='47.1' y='7.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='47.38' y='7.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='48' y='7.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>U3</text>
+<rect x='49.1' y='34.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='49.38' y='34.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='50' y='34.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>U4</text>
+<rect x='13.1' y='21.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='13.38' y='21.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='14' y='21.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>U5</text>
+<rect x='25.5' y='7.275' width='3' height='1.45' rx='0.2' fill='#292a2b' stroke='#111' stroke-width='0.08'/>
+<rect x='25.82' y='8.725' width='0.36' height='0.55' fill='#bbb'/>
+<rect x='26.82' y='8.725' width='0.36' height='0.55' fill='#bbb'/>
+<rect x='27.82' y='8.725' width='0.36' height='0.55' fill='#bbb'/>
+<text x='27' y='8.25' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.65' fill='#ddd' text-anchor='middle'>Q1</text>
+<rect x='31.5' y='7.275' width='3' height='1.45' rx='0.2' fill='#292a2b' stroke='#111' stroke-width='0.08'/>
+<rect x='31.82' y='8.725' width='0.36' height='0.55' fill='#bbb'/>
+<rect x='32.82' y='8.725' width='0.36' height='0.55' fill='#bbb'/>
+<rect x='33.82' y='8.725' width='0.36' height='0.55' fill='#bbb'/>
+<text x='33' y='8.25' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.65' fill='#ddd' text-anchor='middle'>Q2</text>
+<rect x='37.5' y='7.275' width='3' height='1.45' rx='0.2' fill='#292a2b' stroke='#111' stroke-width='0.08'/>
+<rect x='37.82' y='8.725' width='0.36' height='0.55' fill='#bbb'/>
+<rect x='38.82' y='8.725' width='0.36' height='0.55' fill='#bbb'/>
+<rect x='39.82' y='8.725' width='0.36' height='0.55' fill='#bbb'/>
+<text x='39' y='8.25' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.65' fill='#ddd' text-anchor='middle'>Q3</text>
+<rect x='20.5' y='34.275' width='3' height='1.45' rx='0.2' fill='#292a2b' stroke='#111' stroke-width='0.08'/>
+<rect x='20.82' y='35.725' width='0.36' height='0.55' fill='#bbb'/>
+<rect x='21.82' y='35.725' width='0.36' height='0.55' fill='#bbb'/>
+<rect x='22.82' y='35.725' width='0.36' height='0.55' fill='#bbb'/>
+<text x='22' y='35.25' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.65' fill='#ddd' text-anchor='middle'>Q4</text>
+<rect x='33.5' y='34.275' width='3' height='1.45' rx='0.2' fill='#292a2b' stroke='#111' stroke-width='0.08'/>
+<rect x='33.82' y='35.725' width='0.36' height='0.55' fill='#bbb'/>
+<rect x='34.82' y='35.725' width='0.36' height='0.55' fill='#bbb'/>
+<rect x='35.82' y='35.725' width='0.36' height='0.55' fill='#bbb'/>
+<text x='35' y='35.25' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.65' fill='#ddd' text-anchor='middle'>Q5</text>
+<rect x='56.5' y='34.275' width='3' height='1.45' rx='0.2' fill='#292a2b' stroke='#111' stroke-width='0.08'/>
+<rect x='56.82' y='35.725' width='0.36' height='0.55' fill='#bbb'/>
+<rect x='57.82' y='35.725' width='0.36' height='0.55' fill='#bbb'/>
+<rect x='58.82' y='35.725' width='0.36' height='0.55' fill='#bbb'/>
+<text x='58' y='35.25' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.65' fill='#ddd' text-anchor='middle'>Q6</text>
+<rect x='27.1' y='14.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='27.38' y='14.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='28' y='14.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R1</text>
+<rect x='21.1' y='11.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='21.38' y='11.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='22' y='11.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R2</text>
+<rect x='45.1' y='11.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='45.38' y='11.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='46' y='11.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R3</text>
+<rect x='13.1' y='11.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='13.38' y='11.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='14' y='11.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R4</text>
+<rect x='53.1' y='11.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='53.38' y='11.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='54' y='11.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R5</text>
+<rect x='42.1' y='14.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='42.38' y='14.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='43' y='14.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R6</text>
+<rect x='56.1' y='24.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='56.38' y='24.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='57' y='24.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R7</text>
+<rect x='24.1' y='29.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='24.38' y='29.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='25' y='29.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R8</text>
+<rect x='30.1' y='29.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='30.38' y='29.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='31' y='29.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R9</text>
+<rect x='38.1' y='29.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='38.38' y='29.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='39' y='29.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R10</text>
+<rect x='47.1' y='29.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='47.38' y='29.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='48' y='29.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R11</text>
+<rect x='57.1' y='29.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='57.38' y='29.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='58' y='29.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>R12</text>
+<rect x='30.1' y='16.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='30.38' y='16.55' width='1.24' height='0.9' fill='#6e4934'/>
+<text x='31' y='16.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>C1</text>
+<rect x='38.1' y='16.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='38.38' y='16.55' width='1.24' height='0.9' fill='#6e4934'/>
+<text x='39' y='16.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>C2</text>
+<rect x='17.1' y='11.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='17.38' y='11.55' width='1.24' height='0.9' fill='#6e4934'/>
+<text x='18' y='11.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>C3</text>
+<rect x='49.1' y='11.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='49.38' y='11.55' width='1.24' height='0.9' fill='#6e4934'/>
+<text x='50' y='11.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>C4</text>
+<rect x='54.1' y='19.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='54.38' y='19.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='55' y='19.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>JP1</text>
+<rect x='47.1' y='19.55' width='1.8' height='0.9' rx='0.12' fill='#d0cec6'/>
+<rect x='47.38' y='19.55' width='1.24' height='0.9' fill='#34312f'/>
+<text x='48' y='19.2' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.55' fill='#f2f2ec' text-anchor='middle'>SW1</text>
+<text x='35' y='40.9' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.8' fill='#ffdf80' text-anchor='middle'>DEFAULT-OFF /OE · H/F SUPERVISORS · DAT3 ACMD42 CONTROL</text>
+<circle id='connector0pin' cx='3.81' cy='11' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='3.81' cy='11' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='5.31' y='11.31' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8'>H_DAT2</text>
+<circle id='connector1pin' cx='3.81' cy='13.54' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='3.81' cy='13.54' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='5.31' y='13.85' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8'>H_DAT3</text>
+<circle id='connector2pin' cx='3.81' cy='16.08' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='3.81' cy='16.08' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='5.31' y='16.39' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8'>H_CMD</text>
+<circle id='connector3pin' cx='3.81' cy='18.62' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='3.81' cy='18.62' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='5.31' y='18.93' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8'>H_VDD</text>
+<circle id='connector4pin' cx='3.81' cy='21.16' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='3.81' cy='21.16' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='5.31' y='21.47' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8'>H_CLK</text>
+<circle id='connector5pin' cx='3.81' cy='23.7' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='3.81' cy='23.7' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='5.31' y='24.01' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8'>H_GND</text>
+<circle id='connector6pin' cx='3.81' cy='26.24' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='3.81' cy='26.24' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='5.31' y='26.55' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8'>H_DAT0</text>
+<circle id='connector7pin' cx='3.81' cy='28.78' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='3.81' cy='28.78' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='5.31' y='29.09' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8'>H_DAT1</text>
+<circle id='connector8pin' cx='66.19' cy='7.3' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='66.19' cy='7.3' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='64.69' y='7.61' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_DAT2</text>
+<circle id='connector9pin' cx='66.19' cy='9.84' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='66.19' cy='9.84' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='64.69' y='10.15' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_DAT3</text>
+<circle id='connector10pin' cx='66.19' cy='12.38' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='66.19' cy='12.38' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='64.69' y='12.69' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_CMD</text>
+<circle id='connector11pin' cx='66.19' cy='14.92' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='66.19' cy='14.92' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='64.69' y='15.23' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_CLK</text>
+<circle id='connector12pin' cx='66.19' cy='17.46' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='66.19' cy='17.46' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='64.69' y='17.77' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_DAT0</text>
+<circle id='connector13pin' cx='66.19' cy='20' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='66.19' cy='20' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='64.69' y='20.31' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_DAT1</text>
+<circle id='connector14pin' cx='66.19' cy='22.54' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='66.19' cy='22.54' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='64.69' y='22.85' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_HOST_ABSENT</text>
+<circle id='connector15pin' cx='66.19' cy='25.08' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='66.19' cy='25.08' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='64.69' y='25.39' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_ARM</text>
+<circle id='connector16pin' cx='66.19' cy='27.62' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='66.19' cy='27.62' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='64.69' y='27.93' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_PU_OFF</text>
+<circle id='connector17pin' cx='66.19' cy='30.16' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='66.19' cy='30.16' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='64.69' y='30.47' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_3V3</text>
+<circle id='connector18pin' cx='66.19' cy='32.7' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>
+<circle cx='66.19' cy='32.7' r='0.43' fill='#777' stroke='#333' stroke-width='0.08'/>
+<text x='64.69' y='33.01' font-family='Droid Sans Mono, DejaVu Sans Mono, monospace' font-size='0.68' fill='#f4f4e8' text-anchor='end'>F_GND</text>
 </g>
 </svg>
