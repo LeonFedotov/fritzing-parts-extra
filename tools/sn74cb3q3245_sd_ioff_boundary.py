@@ -47,37 +47,46 @@ def load_design() -> dict:
     if len(names) != len(set(names)):
         raise ValueError("connector names must be unique")
     if names != [
-        "H_CLK", "H_CMD", "H_DAT0", "H_VDD", "H_GND",
-        "F_CLK", "F_CMD", "F_DAT0", "F_SENSE", "F_3V3", "F_GND",
+        "H_DAT2", "H_DAT3", "H_CMD", "H_VDD", "H_CLK", "H_GND",
+        "H_DAT0", "H_DAT1", "F_DAT2", "F_DAT3", "F_CMD", "F_CLK",
+        "F_DAT0", "F_DAT1", "F_HOST_ABSENT", "F_ARM", "F_PU_OFF",
+        "F_3V3", "F_GND",
     ]:
         raise ValueError("the public header contract changed unexpectedly")
     if data["electrical_intent"]["galvanic_isolation"] is not False:
         raise ValueError("this common-ground design must not claim galvanic isolation")
     if data["connector_buses"] != [{
         "id": "common_ground",
-        "connectors": [4, 10],
-        "description": "H_GND and F_GND are the same electrical net",
+        "connectors": [5, 18],
+        "description": "H_GND and F_GND are the only directly bussed header pins",
     }]:
-        raise ValueError("only H_GND and F_GND may be bussed in Rev 0")
+        raise ValueError("only H_GND and F_GND may be bussed in Rev 1")
     domains = {domain["name"]: domain for domain in data["power_domains"]}
     if set(domains) != {"H_VDD", "F_3V3"} or domains["H_VDD"]["bussed_to"] or domains["F_3V3"]["bussed_to"]:
         raise ValueError("H_VDD sense and F_3V3 power must remain separate domains")
     nets = {net["name"]: set(net["nodes"]) for net in data["nets"]}
-    required_nets = {
-        "H_CLK": {"J1.1", "U1.2(A1)"},
-        "H_CMD": {"J1.2", "U1.3(A2)"},
-        "H_DAT0": {"J1.3", "U1.4(A3)"},
-        "F_CLK": {"J2.1", "U1.18(B1)"},
-        "F_CMD": {"J2.2", "U1.17(B2)"},
-        "F_DAT0": {"J2.3", "U1.16(B3)"},
-        "H_VDD": {"J1.4", "Q1.G", "R2.1"},
-        "OE_N": {"U1.19(/OE)", "R1.2", "Q1.D", "Q2.G"},
-        "F_SENSE": {"J2.4", "R3.2", "Q2.D"},
-        "F_3V3": {"J2.5", "U1.20(VCC)", "R1.1", "R3.1", "C1.1", "C2.1"},
-        "GND": {"J1.5", "J2.6", "U1.10(GND)", "Q1.S", "Q2.S", "R2.2", "C1.2", "C2.2"},
+    connector_nodes = {
+        "H_DAT2": "J1.1", "H_DAT3": "J1.2", "H_CMD": "J1.3",
+        "H_VDD": "J1.4", "H_CLK": "J1.5", "H_DAT0": "J1.7",
+        "H_DAT1": "J1.8", "F_DAT2": "J2.1", "F_DAT3": "J2.2",
+        "F_CMD": "J2.3", "F_CLK": "J2.4", "F_DAT0": "J2.5",
+        "F_DAT1": "J2.6", "F_HOST_ABSENT": "J2.7", "F_ARM": "J2.8",
+        "F_PU_OFF": "J2.9", "F_3V3": "J2.10",
     }
-    if nets != required_nets:
-        raise ValueError("net list differs from the reviewed Rev-0 circuit contract")
+    for net_name, node in connector_nodes.items():
+        if node not in nets.get(net_name, set()):
+            raise ValueError(f"{net_name} is missing header node {node}")
+    if not {"J1.6", "J2.11"} <= nets.get("GND", set()):
+        raise ValueError("host and local grounds must share only the GND net")
+    if any({"J1.4", "J2.10"} <= nodes for nodes in nets.values()):
+        raise ValueError("H_VDD and F_3V3 must never be bussed")
+    for channel in data["electrical_intent"]["channels"]:
+        host_node = f"U1.{channel['u1_a_pin']}({channel['u1_a']})"
+        local_node = f"U1.{channel['u1_b_pin']}({channel['u1_b']})"
+        if host_node not in nets.get(channel["host"], set()):
+            raise ValueError(f"missing host switch node {host_node}")
+        if local_node not in nets.get(channel["local"], set()):
+            raise ValueError(f"missing local switch node {local_node}")
     all_nodes = [node for net in data["nets"] for node in net["nodes"]]
     if len(all_nodes) != len(set(all_nodes)):
         raise ValueError("a circuit node appears in more than one net")
@@ -165,8 +174,8 @@ def breadboard(data: dict, layer_id: str) -> str:
         svg_header(width, height),
         f"<g id='{layer_id}'>",
         f"<rect x='0.15' y='0.15' width='{n(width - 0.3)}' height='{n(height - 0.3)}' rx='{n(board['corner_radius_mm'])}' fill='#176b58' stroke='#0c493c' stroke-width='0.3'/>",
-        "<path d='M1.5,4.4 H43.5' stroke='#d8e2d5' stroke-width='0.16' opacity='0.8'/>",
-        f"<text x='{n(width / 2)}' y='2.45' {MONO} font-size='1.4' font-weight='bold' fill='#f5f4dc' text-anchor='middle'>SD Ioff BOUNDARY · REV 0</text>",
+        f"<path d='M1.5,4.4 H{n(width - 1.5)}' stroke='#d8e2d5' stroke-width='0.16' opacity='0.8'/>",
+        f"<text x='{n(width / 2)}' y='2.45' {MONO} font-size='1.4' font-weight='bold' fill='#f5f4dc' text-anchor='middle'>SD Ioff BOUNDARY · REV 1 · 6-LINE</text>",
         f"<text x='{n(width / 2)}' y='{n(height - 1.0)}' {MONO} font-size='1.0' font-weight='bold' fill='#ffcf5b' text-anchor='middle'>{x(status)}</text>",
     ]
     for header in data["headers"]:
@@ -176,6 +185,7 @@ def breadboard(data: dict, layer_id: str) -> str:
         parts.append(f"<text x='{n(tx)}' y='6.1' {MONO} font-size='0.95' fill='#f5f4dc' text-anchor='{anchor}'>{x(header['ref'])} {x(header['name'])}</text>")
     for component in data["components"]:
         parts.extend(smd_body(component))
+    parts.append(f"<text x='{n(width / 2)}' y='{n(height - 3.1)}' {MONO} font-size='0.8' fill='#ffdf80' text-anchor='middle'>DEFAULT-OFF /OE · H/F SUPERVISORS · DAT3 ACMD42 CONTROL</text>")
     for pin in connectors(data):
         cid, px, py = pin["connector"], pin["x_mm"], pin["y_mm"]
         parts.append(f"<circle id='connector{cid}pin' cx='{n(px)}' cy='{n(py)}' r='0.88' fill='#d6b34e' stroke='#8f6c18' stroke-width='0.12'/>")
@@ -190,28 +200,30 @@ def breadboard(data: dict, layer_id: str) -> str:
 
 def schematic(data: dict) -> str:
     con = connectors(data)
-    width, height = 240.0, 170.0
-    box_x, box_y, box_w, box_h = 20.0, 10.0, 200.0, 150.0
-    left_y = [46, 69, 92, 115, 138]
-    right_y = [42, 61, 80, 99, 118, 137]
+    left = [pin for pin in con if pin["side"] == "left"]
+    right = [pin for pin in con if pin["side"] == "right"]
+    width, height = 280.0, 210.0
+    box_x, box_y, box_w, box_h = 24.0, 10.0, 232.0, 190.0
+    left_y = [34 + i * 21 for i in range(len(left))]
+    right_y = [24 + i * 16 for i in range(len(right))]
     parts = [
         "<?xml version='1.0' encoding='UTF-8'?>",
-        "<svg xmlns='http://www.w3.org/2000/svg' width='2.4in' height='1.7in' viewBox='0 0 240 170'>",
+        "<svg xmlns='http://www.w3.org/2000/svg' width='2.8in' height='2.1in' viewBox='0 0 280 210'>",
         "<g id='schematic'>",
         f"<rect x='{box_x}' y='{box_y}' width='{box_w}' height='{box_h}' rx='3' fill='#fff' stroke='#000' stroke-width='1.2'/>",
-        "<text x='120' y='22' font-family='Droid Sans' font-size='8' font-weight='bold' text-anchor='middle'>SD Ioff Boundary · Rev 0</text>",
-        "<text x='120' y='32' font-family='Droid Sans' font-size='6.4' text-anchor='middle'>SN74CB3Q3245 · /OE defaults HIGH (off)</text>",
-        "<text x='120' y='70' font-family='Droid Sans' font-size='6.2' text-anchor='middle'>CLK · CMD · DAT0</text>",
-        "<text x='120' y='79' font-family='Droid Sans' font-size='6.2' text-anchor='middle'>bidirectional switched paths</text>",
-        "<text x='120' y='106' font-family='Droid Sans' font-size='6.2' text-anchor='middle'>F_SENSE: HIGH = H_VDD present</text>",
-        "<text x='120' y='153' font-family='Droid Sans' font-size='6.2' font-weight='bold' fill='#b42318' text-anchor='middle'>EXPERIMENTAL / UNBUILT · COMMON GROUND</text>",
+        "<text x='140' y='23' font-family='Droid Sans' font-size='8' font-weight='bold' text-anchor='middle'>SD Ioff Boundary · Rev 1</text>",
+        "<text x='140' y='34' font-family='Droid Sans' font-size='6.4' text-anchor='middle'>SN74CB3Q3245 · CLK/CMD/DAT0..3 · /OE defaults HIGH</text>",
+        "<text x='140' y='78' font-family='Droid Sans' font-size='6.2' text-anchor='middle'>H_PG AND F_PG AND FPGA_ARM</text>",
+        "<text x='140' y='88' font-family='Droid Sans' font-size='6.2' text-anchor='middle'>host-referenced DAT3 47k · optical ACMD42 off</text>",
+        "<text x='140' y='118' font-family='Droid Sans' font-size='6.2' text-anchor='middle'>F_HOST_ABSENT is active HIGH</text>",
+        "<text x='140' y='190' font-family='Droid Sans' font-size='6.2' font-weight='bold' fill='#b42318' text-anchor='middle'>EXPERIMENTAL / UNBUILT / NOT FABRICATION READY</text>",
     ]
-    for pin, py in zip(con[:5], left_y):
+    for pin, py in zip(left, left_y):
         cid = pin["connector"]
         parts.append(f"<line id='connector{cid}pin' x1='0' y1='{py}' x2='{box_x}' y2='{py}' stroke='#000' stroke-width='1.2'/>")
         parts.append(f"<rect id='connector{cid}terminal' x='0' y='{py - 0.5}' width='1' height='1' fill='none'/>")
         parts.append(f"<text x='{box_x + 3}' y='{py + 2.5}' font-family='Droid Sans' font-size='7' text-anchor='start'>{x(pin['name'])}</text>")
-    for pin, py in zip(con[5:], right_y):
+    for pin, py in zip(right, right_y):
         cid = pin["connector"]
         parts.append(f"<line id='connector{cid}pin' x1='{box_x + box_w}' y1='{py}' x2='{width}' y2='{py}' stroke='#000' stroke-width='1.2'/>")
         parts.append(f"<rect id='connector{cid}terminal' x='{width - 1}' y='{py - 0.5}' width='1' height='1' fill='none'/>")
@@ -227,10 +239,10 @@ def pcb(data: dict) -> str:
         svg_header(width, height),
         "<g id='silkscreen'>",
         f"<rect x='0.15' y='0.15' width='{n(width - 0.3)}' height='{n(height - 0.3)}' rx='{n(board['corner_radius_mm'])}' fill='none' stroke='#000' stroke-width='0.3'/>",
-        f"<text x='{n(width / 2)}' y='3.0' {MONO} font-size='1.2' text-anchor='middle'>SD Ioff BOUNDARY · REV 0 · EXPERIMENTAL</text>",
+        f"<text x='{n(width / 2)}' y='3.0' {MONO} font-size='1.2' text-anchor='middle'>SD Ioff BOUNDARY · REV 1 · CONCEPT ONLY</text>",
         "<text x='3.81' y='7.3' font-family='Droid Sans Mono' font-size='0.85' text-anchor='middle'>J1</text>",
         f"<text x='{n(width - 3.81)}' y='6.1' font-family='Droid Sans Mono' font-size='0.85' text-anchor='middle'>J2</text>",
-        "<text x='22.5' y='15.3' font-family='Droid Sans Mono' font-size='1.2' text-anchor='middle'>U1</text>",
+        f"<text x='{n(width / 2)}' y='{n(height / 2 + 0.3)}' font-family='Droid Sans Mono' font-size='1.2' text-anchor='middle'>U1</text>",
         "</g>",
     ]
     for layer in ("copper0", "copper1"):
@@ -261,12 +273,12 @@ def fzp(data: dict) -> str:
             "  </connector>"
         )
     description = (
-        "EXPERIMENTAL / UNBUILT Rev-0 reference-board concept. Three SD lines "
-        "(CLK, CMD and DAT0) cross an SN74CB3Q3245 partial-power-down/Ioff bus "
-        "switch. R1 holds /OE high (off) from local F_3V3; host H_VDD drives Q1 "
-        "to pull /OE low. Q2 and R3 provide active-high local F_SENSE. H_GND and "
-        "F_GND are directly common: this is not galvanic isolation and not a "
-        "voltage-level translator. Header geometry and circuit values are provisional."
+        "EXPERIMENTAL / UNBUILT / NOT FABRICATION READY Rev-1 module concept. "
+        "CLK, CMD and DAT0..3 cross six SN74CB3Q3245 Ioff channels. /OE defaults "
+        "high and three hardware gates require supervised host power, supervised "
+        "local power and FPGA_ARM. A host-referenced 47-kOhm DAT3 startup pull-up "
+        "is optically disconnected by qualified F_PU_OFF after ACMD42. H_GND and "
+        "F_GND are common; this is not galvanic isolation or a level translator."
     )
     bus_xml = []
     for bus in data["connector_buses"]:
@@ -280,10 +292,10 @@ def fzp(data: dict) -> str:
  <date>{x(data['date'])}</date>
  <author>{x(data['author'])}</author>
  <url>{x(data['source_url'])}</url>
- <tags><tag>SN74CB3Q3245</tag><tag>SD</tag><tag>SPI</tag><tag>Ioff</tag><tag>bus switch</tag><tag>FPGA</tag><tag>experimental</tag></tags>
+ <tags><tag>SN74CB3Q3245</tag><tag>SD</tag><tag>four-bit</tag><tag>Ioff</tag><tag>bus switch</tag><tag>FPGA</tag><tag>experimental</tag></tags>
  <properties>
   <property name='family'>SD Ioff boundary module</property>
-  <property name='variant'>Experimental Rev 0</property>
+  <property name='variant'>Experimental Rev 1</property>
   <property name='status'>{x(data['status'])}</property>
   <property name='license'>{x(data['license'])}</property>
  </properties>
@@ -326,7 +338,7 @@ def readme(data: dict) -> str:
         )
     bom_rows = [[item["qty"], item["refs"], item["value"], item["package"], item["status"]] for item in data["bom"]]
     limitations = "\n".join(f"- {item}" for item in data["limitations"])
-    return f"""# SN74CB3Q3245 SD Ioff Boundary — Experimental Rev 0
+    return f"""# SN74CB3Q3245 SD Ioff Boundary — Experimental Rev 1
 
 > **EXPERIMENTAL / UNBUILT.** This is a proposed reference-board Fritzing
 > part and machine-readable circuit intent. It has not been fabricated or
@@ -335,10 +347,10 @@ def readme(data: dict) -> str:
 
 ![Conceptual breadboard view](preview.png)
 
-This proposed 45 × 30 mm module places a TI SN74CB3Q3245PW partial-power-down
-(`Ioff`) bus switch between three microscope/SD-host lines and a local FPGA.
-Only `CLK`, `CMD`, and `DAT0` cross the switch. The intended use is a
-3.3 V, SPI/one-bit experimental SD boundary; both sides share ground.
+This proposed 70 × 44 mm module places a TI SN74CB3Q3245PWR partial-power-down
+(`Ioff`) bus switch between all six native-SD signals and a local FPGA.
+`CLK`, `CMD`, and `DAT0..3` cross the switch. Both sides share ground; this is
+a 3.3-V four-bit experimental boundary, not galvanic isolation.
 
 The artwork is a module-level Fritzing representation, not fabrication-ready
 PCB data. The exact circuit, component placement, net list, BOM and package
@@ -348,36 +360,40 @@ and consumed by the deterministic generator.
 ## Electrical intent
 
 ```text
- H_CLK  ───────── A1  U1  B1 ───────── F_CLK
- H_CMD  ───────── A2      B2 ───────── F_CMD
- H_DAT0 ───────── A3      B3 ───────── F_DAT0
-                         /OE
-                          │ OE_N (R1 pulls HIGH = switch OFF)
- H_VDD ──> Q1 pull-down ──┘
-                          └──> Q2 inverter ──> F_SENSE (active HIGH)
+ H_CLK/CMD/DAT0..3 ── U1 six Ioff channels ── F_CLK/CMD/DAT0..3
+
+ U1_nOE ── 47k ── F_3V3                 (default OFF)
+ U1_nOE ── Q1(H_PG) ── Q2(F_PG) ── Q3(FPGA_ARM) ── GND
+
+ H_VDD ── U2 supervisor ── H_PG
+ F_3V3 ── U3 supervisor ── F_PG
+ H_VDD ── Q5 ── 47k ── H_DAT3           (connected at startup)
+ F_PU_OFF ── Q6/U4 optocoupler ── Q5 gate
 
  H_GND ═════════════════════════════════ F_GND  (common ground)
- F_3V3 ──> U1 VCC, R1/R3 pull-ups and decoupling
 ```
 
-- `R1` pulls `OE_N` to local `F_3V3`, so U1 defaults **disabled**.
-- When nominal 3.3 V `H_VDD` is present, Q1 pulls `OE_N` low and enables U1.
-- Q2 inverts `OE_N`; `F_SENSE` is therefore **active high** and matches the
-  main diagram's P1B1 sense polarity.
-- `H_VDD` is a high-impedance sense input. It does not power `F_3V3`.
+- `R1` pulls `U1_nOE` to local `F_3V3`, so U1 defaults **disabled**.
+- U1 connects only when `H_PG`, `F_PG`, and `FPGA_ARM` are all high.
+- `F_HOST_ABSENT` is active high and must asynchronously mask/reset FPGA I/O.
+- The 47-kOhm DAT3 startup pull-up is referenced only to `H_VDD`; qualified
+  `F_PU_OFF` optically disconnects it after ACMD42.
+- `H_VDD` is a sense/reference rail. It never powers `F_3V3`.
 - U1's documented `Ioff` behavior is the reason for this part choice when the
   local supply is off. It does not remove the shared-ground connection.
 
 ## Power/state truth table
 
-| `F_3V3` | `H_VDD` | U1 path | `F_SENSE` |
-|---|---|---|---|
-| off | off | unpowered / Ioff condition | unpowered; do not interpret |
-| off | present | unpowered / Ioff condition | unpowered; do not interpret |
-| on | off | `/OE` pulled high, disconnected | low |
-| on | present | Q1 pulls `/OE` low, connected | high |
+| `H_VDD` | `F_3V3` | `FPGA_ARM` | U1 path | DAT3 startup pull-up |
+|---|---|---|---|---|
+| off | off | X | disconnected | unpowered |
+| good | off | X | disconnected by Ioff | connected to host rail |
+| off | good | X | disconnected by Q1 | no source |
+| good | good | 0 | `/OE` high, disconnected | connected |
+| good | good | 1 | six channels connected | connected until ACMD42 |
 
-Transitions and MOSFET thresholds remain to be verified on hardware.
+All transitions, thresholds, leakage, pull-up behavior, and 24-MHz signal
+integrity remain to be verified on hardware.
 
 ## Header contract
 
@@ -393,9 +409,12 @@ There is deliberately no bus between `H_VDD` and `F_3V3`.
 | clock | `H_CLK` | A1, package pin 2 | B1, package pin 18 | `F_CLK` |
 | command | `H_CMD` | A2, package pin 3 | B2, package pin 17 | `F_CMD` |
 | data 0 | `H_DAT0` | A3, package pin 4 | B3, package pin 16 | `F_DAT0` |
+| data 1 | `H_DAT1` | A4, package pin 5 | B4, package pin 15 | `F_DAT1` |
+| data 2 | `H_DAT2` | A5, package pin 6 | B5, package pin 14 | `F_DAT2` |
+| data 3 | `H_DAT3` | A6, package pin 7 | B6, package pin 13 | `F_DAT3` |
 
 U1 pin 19 is active-low `/OE`, pin 20 is `VCC`, and pin 10 is `GND`.
-Channels 4–8 and package pin 1 (`NC`) are intentionally unconnected.
+Channels 7–8 and package pin 1 (`NC`) are intentionally unconnected.
 
 ## Provisional BOM
 
@@ -405,16 +424,21 @@ Channels 4–8 and package pin 1 (`NC`) are intentionally unconnected.
 
 {limitations}
 
-Before connecting a microscope, validate the board first with current-limited
-supplies and a replaceable SD host. Check at minimum: no back-power current,
-`F_SENSE` polarity, `/OE` default-off behavior, all four power-order cases,
-signal levels, ringing and timing at the intended clock rate.
+Before connecting a microscope, validate a real reviewed PCB first with
+current-limited supplies and a replaceable SD host. Check at minimum: no
+back-power current, `F_HOST_ABSENT` polarity, `/OE` default-off behavior, all
+four power-order cases, DAT3/ACMD42 control, signal levels, ringing, lane skew,
+and timing at 400 kHz, 12 MHz, and 24 MHz.
 
 ## Sources and regeneration
 
 - TI, [SN74CB3Q3245 8-Bit FET Bus Switch With 2.5-V/3.3-V Low-Voltage Bus
   Switch](https://www.ti.com/lit/ds/symlink/sn74cb3q3245.pdf), including the
   PW/TSSOP-20 pinout and specified partial-power-down `Ioff` behavior.
+- TI, [TLV840 voltage supervisor](https://www.ti.com/lit/ds/symlink/tlv840.pdf),
+  including the active/production `TLV840CADL28DBVR` orderable variant.
+- Vishay, [VO617A optocoupler](https://www.vishay.com/docs/83430/vo617a.pdf),
+  whose CTR and LED current remain a hardware qualification item.
 - [`design/reference-board.json`](design/reference-board.json) is the honest
   machine-readable design source for this unbuilt concept; it is not a
   substitute for a reviewed KiCad project or manufacturing files.

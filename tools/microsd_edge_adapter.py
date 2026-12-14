@@ -27,14 +27,14 @@ STEM = "microsd_edge_adapter"
 
 # pin: (source Eagle pad, public name, description)
 PIN_INFO = {
-    "1": ("DAT2", "DAT2", "Data 2 in SD mode; unused in SPI mode"),
-    "2": ("CD/DAT3", "DAT3/CD", "Data 3/card detect in SD mode; chip select (CS) in SPI mode"),
-    "3": ("CMD", "CMD", "Command in SD mode; data in (MOSI/DI) in SPI mode"),
-    "4": ("VCC", "VDD", "Card supply, normally 2.7-3.6 V"),
-    "5": ("CLK", "CLK", "Clock"),
-    "6": ("GND", "VSS", "Ground"),
-    "7": ("DAT0", "DAT0", "Data 0 in SD mode; data out (MISO/DO) in SPI mode"),
-    "8": ("DAT1", "DAT1", "Data 1 in SD mode; unused in SPI mode"),
+    "1": ("DAT2", "H_DAT2", "Host-side native-SD data lane 2"),
+    "2": ("CD/DAT3", "H_DAT3", "Host-side native-SD data lane 3; not the socket's mechanical card-detect switch"),
+    "3": ("CMD", "H_CMD", "Host-side native-SD command"),
+    "4": ("VCC", "H_VDD", "Host SD supply sense/reference only; never power local FPGA electronics from this connector"),
+    "5": ("CLK", "H_CLK", "Host-driven native-SD clock"),
+    "6": ("GND", "H_GND", "Host/common signal ground"),
+    "7": ("DAT0", "H_DAT0", "Host-side native-SD data lane 0"),
+    "8": ("DAT1", "H_DAT1", "Host-side native-SD data lane 1"),
 }
 PHYSICAL_ORDER = tuple(map(str, range(1, 9)))
 SOURCE_PAD_ORDER = tuple(PIN_INFO[pin][0] for pin in PHYSICAL_ORDER)
@@ -367,17 +367,17 @@ def fzp() -> str:
     return f"""<?xml version='1.0' encoding='UTF-8'?>
 <module fritzingVersion='1.0.0' moduleId='{MODULE_ID}'>
  <version>1</version>
- <title>microSD Card Edge Adapter</title>
- <label>microSD edge</label>
+ <title>ADSM302 microSD Host Edge Adapter</title>
+ <label>ADSM302 microSD edge</label>
  <date>2026-12-14</date>
  <author>fritzing-parts-extra, derived from SparkFun's microSD Sniffer Eagle source</author>
  <url>{SOURCE_URL}</url>
- <tags><tag>microSD</tag><tag>SD card</tag><tag>card edge</tag><tag>adapter</tag><tag>SPI</tag></tags>
+ <tags><tag>microSD</tag><tag>SD card</tag><tag>card edge</tag><tag>adapter</tag><tag>native SD</tag><tag>ADSM302</tag></tags>
  <properties>
   <property name='family'>microSD card</property>
-  <property name='variant'>male edge adapter</property>
+  <property name='variant'>ADSM302 host male edge adapter</property>
  </properties>
- <description>An eight-contact microSD male card edge shown from the contact side, with the contact edge up and the side notch at left. Contacts run left-to-right as 1 through 8: DAT2, DAT3/CD, CMD, VDD, CLK, VSS, DAT0 and DAT1. Outline and contact geometry are derived from SparkFun's microSD Sniffer Eagle package at commit {SOURCE_COMMIT}, licensed CC BY-SA 4.0.</description>
+ <description>An eight-contact ADSM302 microscope-host microSD male edge shown from the contact side, with the contact edge up and the side notch at left. Connectors are H_DAT2, H_DAT3, H_CMD, H_VDD (sense/reference only), H_CLK, H_GND, H_DAT0 and H_DAT1. Outline and contact geometry are derived from SparkFun's microSD Sniffer Eagle package at commit {SOURCE_COMMIT}, licensed CC BY-SA 4.0.</description>
  <views>
   <iconView><layers image='icon/{STEM}_breadboard.svg'><layer layerId='icon'/></layers></iconView>
   <breadboardView><layers image='breadboard/{STEM}_breadboard.svg'><layer layerId='breadboard'/></layers></breadboardView>

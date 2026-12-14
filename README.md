@@ -4,7 +4,7 @@
 drawn from their makers' published design files (gerbers, DXF outlines,
 dimensioned drawings, schematics, datasheets) rather than traced by eye. The
 experimental boundary below is generated from its checked-in machine-readable
-Rev-0 reference design. Each part has breadboard, schematic and PCB views.
+Rev-1 reference design. Each part has breadboard, schematic and PCB views.
 
 | Part | Module id | |
 |---|---|---|
@@ -14,8 +14,8 @@ Rev-0 reference design. Each part has breadboard, schematic and PCB views.
 | [ESP32 DevKit V1 — 30-pin DOIT layout](esp32-devkit-v1) | `studio_microscope_esp32_devkit_v1_30pin` | <img src="esp32-devkit-v1/preview.png" width="100"> |
 | [1BitSquared iCEBreaker v1.0e](icebreaker-v1.0e) | `1BitSquaredICEBreakerV1_0eModuleID` | <img src="icebreaker-v1.0e/preview.png" width="220"> |
 | [Digilent PmodOLED Rev A](pmodoled-reva) | `DigilentPmodOLEDRevA410222ModuleID` | <img src="pmodoled-reva/preview.png" width="180"> |
-| [microSD Card Edge Adapter](microsd-edge-adapter) | `MicroSDEdgeAdapterModuleID` | <img src="microsd-edge-adapter/preview.png" width="90"> |
-| [SN74CB3Q3245 SD Ioff Boundary — experimental, unbuilt Rev 0](sn74cb3q3245-sd-ioff-boundary) | `SN74CB3Q3245SDIoffBoundaryExperimentalRev0ModuleID` | <img src="sn74cb3q3245-sd-ioff-boundary/preview.png" width="180"> |
+| [ADSM302 microSD Host Edge Adapter](microsd-edge-adapter) | `MicroSDEdgeAdapterModuleID` | <img src="microsd-edge-adapter/preview.png" width="90"> |
+| [SN74CB3Q3245 six-line SD Ioff Boundary — experimental, unbuilt Rev 1](sn74cb3q3245-sd-ioff-boundary) | `SN74CB3Q3245SDIoffBoundaryExperimentalRev1ModuleID` | <img src="sn74cb3q3245-sd-ioff-boundary/preview.png" width="180"> |
 
 ## Using them
 
@@ -45,7 +45,7 @@ python3 tools/esp32_devkit_v1.py                                # published pino
 python3 tools/icebreaker_v1_0e.py ~/code/icebreaker              # pinned official v1.0e checkout
 python3 tools/pmodoled_reva.py                                   # published dimensions are in the script
 python3 tools/microsd_edge_adapter.py ~/code/MicroSD_Sniffer     # pinned SparkFun checkout
-python3 tools/sn74cb3q3245_sd_ioff_boundary.py                   # experimental Rev-0 design JSON is in the part folder
+python3 tools/sn74cb3q3245_sd_ioff_boundary.py                   # experimental Rev-1 design JSON is in the part folder
 ```
 
 ## Licence
