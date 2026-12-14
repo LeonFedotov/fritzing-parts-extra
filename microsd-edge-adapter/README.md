@@ -52,7 +52,11 @@ and begin closer to the contact edge; the other six contacts are 3.25 mm long.
 
 - Breadboard and icon: illustrated contact side with numbered gold fingers.
 - Schematic: pins 1–8 in physical order.
-- PCB: source-exact bottom-side (`copper0`) contact pads and outline reference.
+- PCB: source-exact bottom-side (`copper0`) contact pads and outline reference,
+  drawn like every Fritzing PCB view from the top, looking through the board.
+  That is the contact-side drawing flipped top to bottom: the contact edge is
+  at the bottom, the notch stays at the left, and pins still run 1 to 8 left
+  to right.
 
 The clipped/notched outline is a silkscreen reference. Placing this part does
 not cut the host PCB into a microSD-card shape; create that board contour

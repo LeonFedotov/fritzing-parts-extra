@@ -316,11 +316,27 @@ def schematic() -> str:
     return "\n".join(lines)
 
 
+def top_view_y(y: float) -> float:
+    """Fritzing draws every PCB view from the top, looking through the board
+    at the bottom-layer contacts. That is Eagle's own (y-up) view, so flip the
+    contact-side drawing vertically: the contact edge goes to the bottom, the
+    notch stays at the left and pins still run 1 to 8 left to right."""
+    return height - y
+
+
+top_outline_d = "M " + " L ".join(f"{fmt(x)} {fmt(top_view_y(y))}" for x, y in outline_points) + " Z"
+top_pins_x = [pads[PIN_INFO[pin][0]]["x"] for pin in PHYSICAL_ORDER]
+if top_pins_x != sorted(top_pins_x):
+    sys.exit("PCB top view must keep pins 1 to 8 left to right")
+if not all(top_view_y(pads[name]["y"]) > height / 2 for name in SOURCE_PAD_ORDER):
+    sys.exit("PCB top view must put the contact edge at the bottom")
+
+
 def pcb() -> str:
     lines = [
         "<?xml version='1.0' encoding='UTF-8'?>",
         (
-            "<!-- Bottom-contact geometry from SparkFun microSD Sniffer commit "
+            "<!-- Top view of the bottom-side contacts, from SparkFun microSD Sniffer commit "
             f"{SOURCE_COMMIT}; CC BY-SA 4.0. -->"
         ),
         (
@@ -328,9 +344,9 @@ def pcb() -> str:
             f"height='{height / 25.4:.5f}in' viewBox='0 0 {fmt(width)} {fmt(height)}'>"
         ),
         "<g id='silkscreen'>",
-        f"<path d='{outline_d}' fill='none' stroke='#000000' stroke-width='0.140'/>",
+        f"<path d='{top_outline_d}' fill='none' stroke='#000000' stroke-width='0.140'/>",
         (
-            "<text x='6.050' y='11.600' font-family='Droid Sans' font-size='0.950' "
+            "<text x='6.050' y='4.100' font-family='Droid Sans' font-size='0.950' "
             "text-anchor='middle' fill='#000000'>microSD EDGE</text>"
         ),
         "</g>",
@@ -340,7 +356,7 @@ def pcb() -> str:
         pad = pads[PIN_INFO[pin][0]]
         connector = int(pin) - 1
         x = pad["x"] - pad["w"] / 2
-        y = pad["y"] - pad["h"] / 2
+        y = top_view_y(pad["y"]) - pad["h"] / 2
         lines.append(
             f"<rect id='connector{connector}pad' x='{fmt(x)}' y='{fmt(y)}' "
             f"width='{fmt(pad['w'])}' height='{fmt(pad['h'])}' fill='#f7bd13'/>"
@@ -377,7 +393,7 @@ def fzp() -> str:
   <property name='family'>microSD card</property>
   <property name='variant'>ADSM302 host male edge adapter</property>
  </properties>
- <description>An eight-contact ADSM302 microscope-host microSD male edge shown from the contact side, with the contact edge up and the side notch at left. Connectors are H_DAT2, H_DAT3, H_CMD, H_VDD (sense/reference only), H_CLK, H_GND, H_DAT0 and H_DAT1. Outline and contact geometry are derived from SparkFun's microSD Sniffer Eagle package at commit {SOURCE_COMMIT}, licensed CC BY-SA 4.0.</description>
+ <description>An eight-contact ADSM302 microscope-host microSD male edge shown from the contact side, with the contact edge up and the side notch at left; the PCB view is the usual top view, so there the contact edge is down. Connectors are H_DAT2, H_DAT3, H_CMD, H_VDD (sense/reference only), H_CLK, H_GND, H_DAT0 and H_DAT1. Outline and contact geometry are derived from SparkFun's microSD Sniffer Eagle package at commit {SOURCE_COMMIT}, licensed CC BY-SA 4.0.</description>
  <views>
   <iconView><layers image='icon/{STEM}_breadboard.svg'><layer layerId='icon'/></layers></iconView>
   <breadboardView><layers image='breadboard/{STEM}_breadboard.svg'><layer layerId='breadboard'/></layers></breadboardView>

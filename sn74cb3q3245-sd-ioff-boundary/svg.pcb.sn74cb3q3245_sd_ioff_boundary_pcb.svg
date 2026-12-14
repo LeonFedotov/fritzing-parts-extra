@@ -8,7 +8,8 @@
 <text x='35' y='22.3' font-family='Droid Sans Mono' font-size='1.2' text-anchor='middle'>U1</text>
 </g>
 <g id='copper0'>
-<rect id='connector0pad' x='3.01' y='10.2' width='1.6' height='1.6' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
+<rect x='3.01' y='10.2' width='1.6' height='1.6' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
+<circle id='connector0pad' cx='3.81' cy='11' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector1pad' cx='3.81' cy='13.54' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector2pad' cx='3.81' cy='16.08' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector3pad' cx='3.81' cy='18.62' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
@@ -16,7 +17,8 @@
 <circle id='connector5pad' cx='3.81' cy='23.7' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector6pad' cx='3.81' cy='26.24' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector7pad' cx='3.81' cy='28.78' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
-<rect id='connector8pad' x='65.39' y='6.5' width='1.6' height='1.6' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
+<rect x='65.39' y='6.5' width='1.6' height='1.6' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
+<circle id='connector8pad' cx='66.19' cy='7.3' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector9pad' cx='66.19' cy='9.84' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector10pad' cx='66.19' cy='12.38' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector11pad' cx='66.19' cy='14.92' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
@@ -29,7 +31,8 @@
 <circle id='connector18pad' cx='66.19' cy='32.7' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 </g>
 <g id='copper1'>
-<rect id='connector0pad' x='3.01' y='10.2' width='1.6' height='1.6' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
+<rect x='3.01' y='10.2' width='1.6' height='1.6' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
+<circle id='connector0pad' cx='3.81' cy='11' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector1pad' cx='3.81' cy='13.54' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector2pad' cx='3.81' cy='16.08' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector3pad' cx='3.81' cy='18.62' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
@@ -37,7 +40,8 @@
 <circle id='connector5pad' cx='3.81' cy='23.7' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector6pad' cx='3.81' cy='26.24' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector7pad' cx='3.81' cy='28.78' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
-<rect id='connector8pad' x='65.39' y='6.5' width='1.6' height='1.6' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
+<rect x='65.39' y='6.5' width='1.6' height='1.6' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
+<circle id='connector8pad' cx='66.19' cy='7.3' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector9pad' cx='66.19' cy='9.84' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector10pad' cx='66.19' cy='12.38' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>
 <circle id='connector11pad' cx='66.19' cy='14.92' r='0.8' fill='none' stroke='#f7bd13' stroke-width='0.5'/>

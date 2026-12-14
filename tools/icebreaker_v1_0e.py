@@ -533,8 +533,13 @@ def pcb_svg(pads, npth, edges) -> str:
         "font-family='Droid Sans, sans-serif' font-size='2.1' text-anchor='middle'>iCEBreaker v1.0e</text>",
         " </g>",
     ]
+    # Fritzing's Gerber export reads stroke and stroke-width from each element,
+    # not from its group, and drills only circles: every through-hole connector
+    # is a stroked circle, and pin 1 adds a plain (unrounded) square outline
+    # around it, as Fritzing's own pin-header generator does.
+    copper = "fill='none' stroke='#F7BD13' stroke-width='0.55'"
     for layer in ("copper0", "copper1"):
-        lines.append(f" <g id='{layer}' fill='none' stroke='#F7BD13' stroke-width='0.55'>")
+        lines.append(f" <g id='{layer}'>")
         for index, connector in enumerate(CON):
             if connector.kind == "pad" and layer == "copper0":
                 continue
@@ -546,13 +551,13 @@ def pcb_svg(pads, npth, edges) -> str:
                     f"  <rect id='connector{index}pad' x='{fmt(x - float(sw) / 2)}' "
                     f"y='{fmt(y - float(sh) / 2)}' width='{fmt(float(sw))}' "
                     f"height='{fmt(float(sh))}' fill='#F7BD13' stroke='none'/>")
-            elif connector.pin == "1":
+                continue
+            if connector.pin == "1":
                 lines.append(
-                    f"  <rect id='connector{index}pad' x='{fmt(x - 0.95)}' y='{fmt(y - 0.95)}' "
-                    "width='1.9' height='1.9' rx='0.15'/>")
-            else:
-                lines.append(
-                    f"  <circle id='connector{index}pad' cx='{fmt(x)}' cy='{fmt(y)}' r='0.95'/>")
+                    f"  <rect x='{fmt(x - 0.95)}' y='{fmt(y - 0.95)}' "
+                    f"width='1.9' height='1.9' {copper}/>")
+            lines.append(
+                f"  <circle id='connector{index}pad' cx='{fmt(x)}' cy='{fmt(y)}' r='0.95' {copper}/>")
         lines.append(" </g>")
     lines += ["</svg>", ""]
     return "\n".join(lines)
